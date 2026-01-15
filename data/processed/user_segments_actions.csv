@@ -1,5 +1,5 @@
 tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommended_action
-1,29.85,1,3,0.62525725,High,Discount or plan optimization
+1,29.85,1,3,0.62525725,High,Discount or pricing optimization
 34,56.95,2,2,0.032420345,Low,Monitor
 2,53.85,2,2,0.53941745,Medium,Feature engagement nudges
 45,42.3,3,1,0.046031777,Low,Monitor
@@ -19,23 +19,23 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,106.7,4,0,0.19440424,Low,Loyalty rewards & referrals
 10,55.2,2,2,0.23285766,Low,Monitor
 21,90.05,3,2,0.52905655,Medium,Feature engagement nudges
-1,39.65,2,3,0.9283235,High,Discount or plan optimization
+1,39.65,2,3,0.9283235,High,Discount or pricing optimization
 12,19.8,0,3,0.0686808,Low,Monitor
 1,20.15,0,3,0.5286097,Medium,Monitor
 58,59.9,2,1,0.01629546,Low,Monitor
 49,59.6,3,0,0.1340604,Low,Loyalty rewards & referrals
 30,55.3,2,2,0.08272436,Low,Monitor
 47,99.35,3,0,0.5920955,Medium,Monitor
-1,30.2,1,3,0.74429893,High,Discount or plan optimization
+1,30.2,1,3,0.74429893,High,Discount or pricing optimization
 72,90.25,6,0,0.002665959,Low,Loyalty rewards & referrals
 17,64.7,2,2,0.22990245,Low,Monitor
 71,96.35,4,0,0.0278471,Low,Loyalty rewards & referrals
 2,95.5,3,2,0.72435665,High,Monitor
 27,66.15,4,2,0.028583376,Low,Monitor
 1,20.2,0,3,0.2802936,Low,Monitor
-1,45.25,0,3,0.7021588,High,Discount or plan optimization
+1,45.25,0,3,0.7021588,High,Discount or pricing optimization
 72,99.9,4,0,0.009034118,Low,Loyalty rewards & referrals
-5,69.7,0,3,0.61895096,High,Discount or plan optimization
+5,69.7,0,3,0.61895096,High,Discount or pricing optimization
 46,74.8,1,2,0.21939816,Low,Monitor
 34,106.35,4,0,0.32368422,Low,Loyalty rewards & referrals
 11,97.85,3,2,0.91101885,High,Monitor
@@ -132,13 +132,13 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 13,85.95,1,2,0.47863552,Medium,Feature engagement nudges
 25,58.6,5,2,0.14602432,Low,Monitor
 67,50.55,1,1,0.014656877,Low,Monitor
-1,35.45,1,3,0.7648427,High,Discount or plan optimization
-2,44.35,0,3,0.6480207,High,Discount or plan optimization
+1,35.45,1,3,0.7648427,High,Discount or pricing optimization
+2,44.35,0,3,0.6480207,High,Discount or pricing optimization
 43,25.7,0,1,0.02634504,Low,Monitor
 23,75.0,1,2,0.20200838,Low,Monitor
 64,20.2,0,1,0.0037399975,Low,Monitor
 57,19.6,0,1,0.02818408,Low,Monitor
-1,70.45,0,3,0.8042446,High,Discount or plan optimization
+1,70.45,0,3,0.8042446,High,Discount or pricing optimization
 72,88.05,6,0,0.005522619,Low,Loyalty rewards & referrals
 8,71.15,3,2,0.25956303,Low,Monitor
 61,101.05,3,0,0.026182542,Low,Loyalty rewards & referrals
@@ -146,7 +146,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,23.95,0,1,0.0032770077,Low,Monitor
 65,99.05,4,0,0.033784688,Low,Loyalty rewards & referrals
 3,19.6,0,3,0.023364307,Low,Monitor
-1,45.65,0,3,0.7421829,High,Discount or plan optimization
+1,45.65,0,3,0.7421829,High,Discount or pricing optimization
 30,64.5,3,2,0.021576468,Low,Monitor
 15,69.5,4,2,0.14745541,Low,Monitor
 8,68.55,3,2,0.18709874,Low,Monitor
@@ -165,7 +165,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 53,73.9,4,0,0.007917484,Low,Loyalty rewards & referrals
 11,20.6,0,3,0.027821772,Low,Monitor
 69,19.9,0,1,0.0024225565,Low,Monitor
-4,70.9,0,3,0.7109783,High,Discount or plan optimization
+4,70.9,0,3,0.7109783,High,Discount or pricing optimization
 72,89.05,6,0,0.0036364654,Low,Loyalty rewards & referrals
 58,45.3,3,1,0.60884804,High,Enhanced onboarding & feature education
 16,20.4,0,3,0.11624591,Low,Monitor
@@ -184,7 +184,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 8,84.5,1,2,0.8128279,High,Monitor
 33,74.75,4,2,0.13979393,Low,Monitor
 13,79.25,2,2,0.61998016,High,Monitor
-1,24.8,0,3,0.6367022,High,Discount or plan optimization
+1,24.8,0,3,0.6367022,High,Discount or pricing optimization
 20,51.8,1,3,0.10326635,Low,Monitor
 3,30.4,1,3,0.37373814,Low,Monitor
 13,19.65,0,3,0.036968514,Low,Monitor
@@ -219,14 +219,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 66,56.6,5,0,0.006467178,Low,Loyalty rewards & referrals
 65,84.2,5,0,0.017795537,Low,Loyalty rewards & referrals
 8,80.0,1,2,0.60984313,High,Monitor
-4,70.15,0,3,0.69543135,High,Discount or plan optimization
+4,70.15,0,3,0.69543135,High,Discount or pricing optimization
 71,24.75,0,1,0.0029014493,Low,Monitor
 1,20.2,0,3,0.04908343,Low,Monitor
 4,50.05,1,3,0.38793647,Low,Monitor
 12,19.35,0,3,0.056583162,Low,Monitor
 24,50.6,3,2,0.054389555,Low,Monitor
 31,81.15,5,0,0.08907012,Low,Loyalty rewards & referrals
-1,55.2,1,3,0.6582399,High,Discount or plan optimization
+1,55.2,1,3,0.6582399,High,Discount or pricing optimization
 30,89.9,2,2,0.25590056,Low,Monitor
 47,85.3,5,0,0.031624418,Low,Loyalty rewards & referrals
 54,108.0,5,0,0.20510851,Low,Loyalty rewards & referrals
@@ -251,15 +251,15 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 42,99.0,4,0,0.43334824,Medium,Monitor
 51,93.5,4,0,0.10582561,Low,Loyalty rewards & referrals
 2,70.4,0,3,0.56013954,Medium,Monitor
-1,40.2,2,3,0.9283235,High,Discount or plan optimization
+1,40.2,2,3,0.9283235,High,Discount or pricing optimization
 32,83.7,5,0,0.08233796,Low,Loyalty rewards & referrals
 10,19.85,0,3,0.10781236,Low,Monitor
 67,59.55,5,0,0.037807148,Low,Loyalty rewards & referrals
 61,115.1,6,0,0.038918056,Low,Loyalty rewards & referrals
 50,114.35,6,0,0.19020212,Low,Loyalty rewards & referrals
-2,44.6,0,3,0.6328822,High,Discount or plan optimization
+2,44.6,0,3,0.6328822,High,Discount or pricing optimization
 29,45.0,3,2,0.2690654,Low,Monitor
-3,41.15,2,3,0.7962244,High,Discount or plan optimization
+3,41.15,2,3,0.7962244,High,Discount or pricing optimization
 13,106.9,4,2,0.55632585,Medium,Feature engagement nudges
 57,89.85,2,0,0.17335635,Low,Loyalty rewards & referrals
 31,49.85,4,2,0.0065789614,Low,Monitor
@@ -273,7 +273,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 57,59.75,3,0,0.027542312,Low,Loyalty rewards & referrals
 1,24.8,0,3,0.5435855,Medium,Monitor
 20,107.05,4,2,0.53702974,Medium,Feature engagement nudges
-1,70.6,0,3,0.7757231,High,Discount or plan optimization
+1,70.6,0,3,0.7757231,High,Discount or pricing optimization
 5,85.4,2,2,0.8108166,High,Monitor
 52,105.05,4,0,0.4603397,Medium,Monitor
 21,64.95,3,2,0.19287418,Low,Monitor
@@ -286,7 +286,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,95.15,3,2,0.28087765,Low,Monitor
 22,76.0,0,2,0.07647728,Low,Monitor
 20,44.35,0,3,0.36237285,Low,Monitor
-1,70.0,0,3,0.8463301,High,Discount or plan optimization
+1,70.0,0,3,0.8463301,High,Discount or pricing optimization
 8,74.5,1,2,0.5695931,Medium,Feature engagement nudges
 10,44.85,0,3,0.3877423,Low,Monitor
 24,76.1,0,2,0.35587528,Low,Monitor
@@ -326,13 +326,13 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 69,60.05,5,0,0.016006172,Low,Loyalty rewards & referrals
 52,102.7,4,0,0.27135158,Low,Loyalty rewards & referrals
 11,82.9,2,2,0.672423,High,Monitor
-2,70.35,0,3,0.6028109,High,Discount or plan optimization
+2,70.35,0,3,0.6028109,High,Discount or pricing optimization
 28,35.9,1,3,0.34294346,Low,Monitor
 17,82.65,1,2,0.44462502,Medium,Feature engagement nudges
 35,19.85,0,1,0.007966554,Low,Monitor
 8,19.2,0,3,0.0113957925,Low,Monitor
 46,94.9,3,0,0.11424893,Low,Loyalty rewards & referrals
-7,73.85,0,3,0.6252549,High,Discount or plan optimization
+7,73.85,0,3,0.6252549,High,Discount or pricing optimization
 2,80.6,1,2,0.72771245,High,Monitor
 68,75.8,4,0,0.2822091,Low,Loyalty rewards & referrals
 43,104.6,4,0,0.3465045,Low,Loyalty rewards & referrals
@@ -344,7 +344,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 66,67.45,3,0,0.041297343,Low,Loyalty rewards & referrals
 63,20.5,0,1,0.0103459135,Low,Monitor
 41,20.25,0,1,0.012838353,Low,Monitor
-1,72.1,0,3,0.77184886,High,Discount or plan optimization
+1,72.1,0,3,0.77184886,High,Discount or pricing optimization
 2,90.4,2,2,0.7392964,High,Monitor
 70,19.45,0,1,0.0060400832,Low,Monitor
 23,44.95,2,3,0.23166658,Low,Monitor
@@ -353,7 +353,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 17,44.6,0,3,0.111211374,Low,Monitor
 7,89.15,2,2,0.75917244,High,Monitor
 4,84.8,2,2,0.77838516,High,Monitor
-21,41.9,2,3,0.67885727,High,Discount or plan optimization
+21,41.9,2,3,0.67885727,High,Discount or pricing optimization
 10,80.25,1,2,0.6568145,High,Monitor
 16,54.1,1,3,0.5086717,Medium,Monitor
 64,105.25,4,0,0.06838904,Low,Loyalty rewards & referrals
@@ -445,7 +445,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,64.8,2,2,0.27971908,Low,Monitor
 36,80.4,1,2,0.50460136,Medium,Feature engagement nudges
 60,105.9,4,0,0.3234597,Low,Loyalty rewards & referrals
-1,69.55,0,3,0.8793422,High,Discount or plan optimization
+1,69.55,0,3,0.8793422,High,Discount or pricing optimization
 52,25.05,0,1,0.006229662,Low,Monitor
 8,94.75,3,2,0.76130277,High,Monitor
 72,105.5,5,0,0.047741443,Low,Loyalty rewards & referrals
@@ -458,7 +458,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 28,92.9,4,2,0.07579444,Low,Monitor
 30,80.8,5,0,0.012176106,Low,Loyalty rewards & referrals
 2,20.0,0,3,0.077728935,Low,Monitor
-1,75.1,0,3,0.8275216,High,Discount or plan optimization
+1,75.1,0,3,0.8275216,High,Discount or pricing optimization
 6,19.65,0,3,0.07920278,Low,Monitor
 24,69.45,3,2,0.058268253,Low,Monitor
 4,101.15,3,2,0.75849515,High,Monitor
@@ -470,7 +470,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 44,19.9,0,1,0.0052472847,Low,Monitor
 13,55.95,1,3,0.27010888,Low,Monitor
 17,20.65,0,3,0.028152106,Low,Monitor
-1,55.0,1,3,0.7024683,High,Discount or plan optimization
+1,55.0,1,3,0.7024683,High,Discount or pricing optimization
 9,70.05,3,2,0.1776173,Low,Monitor
 24,53.6,2,2,0.07555946,Low,Monitor
 1,74.7,1,2,0.79849917,High,Monitor
@@ -487,7 +487,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 72,84.5,1,0,0.003731956,Low,Loyalty rewards & referrals
 15,100.15,3,2,0.8755228,High,Monitor
 72,88.6,5,0,0.0036364654,Low,Loyalty rewards & referrals
-1,74.35,0,3,0.75616467,High,Discount or plan optimization
+1,74.35,0,3,0.75616467,High,Discount or pricing optimization
 63,104.8,4,0,0.039317418,Low,Loyalty rewards & referrals
 2,59.0,2,2,0.3694885,Low,Monitor
 2,74.4,1,2,0.6054147,High,Monitor
@@ -496,7 +496,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 22,43.75,3,2,0.24599668,Low,Monitor
 28,60.9,3,2,0.032838617,Low,Monitor
 70,19.8,0,1,0.0038385377,Low,Monitor
-5,28.45,1,3,0.6713626,High,Discount or plan optimization
+5,28.45,1,3,0.6713626,High,Discount or pricing optimization
 12,99.7,4,2,0.86532813,High,Monitor
 34,116.25,6,0,0.069327645,Low,Loyalty rewards & referrals
 71,80.7,1,1,0.00849646,Low,Monitor
@@ -510,7 +510,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,19.85,0,3,0.45223522,Medium,Monitor
 20,94.3,4,2,0.11628459,Low,Monitor
 61,106.45,4,0,0.47375792,Medium,Monitor
-5,74.35,0,3,0.6454477,High,Discount or plan optimization
+5,74.35,0,3,0.6454477,High,Discount or pricing optimization
 56,105.45,4,0,0.30984,Low,Loyalty rewards & referrals
 30,95.0,4,0,0.24787015,Low,Loyalty rewards & referrals
 40,104.8,4,0,0.66574997,High,Monitor
@@ -670,28 +670,28 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 70,57.8,5,0,0.009422669,Low,Loyalty rewards & referrals
 53,19.85,0,1,0.09518057,Low,Monitor
 53,25.55,0,1,0.048032597,Low,Monitor
-1,75.05,0,3,0.82403874,High,Discount or plan optimization
+1,75.05,0,3,0.82403874,High,Discount or pricing optimization
 22,24.85,0,3,0.11712219,Low,Monitor
 52,49.15,3,1,0.42392245,Medium,Monitor
 65,110.35,5,0,0.09777064,Low,Loyalty rewards & referrals
 48,24.55,0,1,0.035450246,Low,Monitor
-2,34.7,1,3,0.66556406,High,Discount or plan optimization
+2,34.7,1,3,0.66556406,High,Discount or pricing optimization
 3,107.95,4,2,0.3057689,Low,Monitor
 45,81.4,1,2,0.16201937,Low,Monitor
 1,80.0,1,2,0.8451016,High,Monitor
 61,73.8,4,0,0.0075458596,Low,Loyalty rewards & referrals
 3,64.4,3,2,0.23253512,Low,Monitor
 40,103.75,4,0,0.24419008,Low,Loyalty rewards & referrals
-1,71.1,0,3,0.8019925,High,Discount or plan optimization
+1,71.1,0,3,0.8019925,High,Discount or pricing optimization
 1,49.9,1,3,0.3079916,Low,Monitor
 51,24.6,0,1,0.023777084,Low,Monitor
-2,49.25,1,3,0.80517364,High,Discount or plan optimization
+2,49.25,1,3,0.80517364,High,Discount or pricing optimization
 52,30.1,1,1,0.03379691,Low,Monitor
 51,83.4,1,2,0.3214631,Low,Monitor
 1,20.45,0,3,0.18232067,Low,Monitor
 31,75.25,4,2,0.067936406,Low,Monitor
 47,20.55,0,1,0.012933908,Low,Monitor
-3,75.1,0,3,0.74410486,High,Discount or plan optimization
+3,75.1,0,3,0.74410486,High,Discount or pricing optimization
 22,20.05,0,3,0.018101277,Low,Monitor
 1,20.65,0,3,0.39667255,Low,Monitor
 72,85.15,5,0,0.0025329683,Low,Loyalty rewards & referrals
@@ -806,7 +806,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,55.2,2,2,0.22943199,Low,Monitor
 71,108.55,5,0,0.31549916,Low,Loyalty rewards & referrals
 40,101.3,3,0,0.6613746,High,Monitor
-1,69.55,0,3,0.8890007,High,Discount or plan optimization
+1,69.55,0,3,0.8890007,High,Discount or pricing optimization
 58,103.25,4,0,0.40682644,Medium,Monitor
 70,104.0,4,0,0.39508775,Low,Loyalty rewards & referrals
 42,25.25,0,1,0.027914895,Low,Monitor
@@ -890,7 +890,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 31,89.3,3,2,0.27772504,Low,Monitor
 50,103.85,4,0,0.47960523,Medium,Monitor
 32,81.1,1,2,0.33701926,Low,Monitor
-1,24.6,0,3,0.66006106,High,Discount or plan optimization
+1,24.6,0,3,0.66006106,High,Discount or pricing optimization
 63,81.2,1,1,0.022625351,Low,Monitor
 30,94.3,3,2,0.344303,Low,Monitor
 71,116.1,6,0,0.043539356,Low,Loyalty rewards & referrals
@@ -912,7 +912,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 72,106.1,4,0,0.11664399,Low,Loyalty rewards & referrals
 12,20.05,0,3,0.040013157,Low,Monitor
 72,25.2,0,1,0.002001681,Low,Monitor
-1,73.55,0,3,0.8055462,High,Discount or plan optimization
+1,73.55,0,3,0.8055462,High,Discount or pricing optimization
 23,75.4,1,2,0.19878957,Low,Monitor
 72,65.55,6,0,0.0062245363,Low,Loyalty rewards & referrals
 26,80.7,1,2,0.32556683,Low,Monitor
@@ -972,7 +972,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 44,30.35,1,1,0.41737393,Medium,Monitor
 59,75.95,4,0,0.019102005,Low,Loyalty rewards & referrals
 71,108.05,5,0,0.33002576,Low,Loyalty rewards & referrals
-1,69.9,0,3,0.8463301,High,Discount or plan optimization
+1,69.9,0,3,0.8463301,High,Discount or pricing optimization
 11,75.25,0,2,0.47466806,Medium,Feature engagement nudges
 62,103.75,4,0,0.18118697,Low,Loyalty rewards & referrals
 35,54.95,2,2,0.03403062,Low,Monitor
@@ -1139,7 +1139,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 6,20.2,0,3,0.07269459,Low,Monitor
 11,75.2,0,2,0.28840706,Low,Monitor
 18,56.8,1,3,0.17173669,Low,Monitor
-1,35.55,1,3,0.7648427,High,Discount or plan optimization
+1,35.55,1,3,0.7648427,High,Discount or pricing optimization
 32,75.5,1,2,0.32090318,Low,Monitor
 29,35.6,2,3,0.10084598,Low,Monitor
 3,60.25,1,3,0.48529434,Medium,Monitor
@@ -1180,7 +1180,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 57,53.75,4,0,0.1807076,Low,Loyalty rewards & referrals
 53,93.45,3,0,0.13803753,Low,Loyalty rewards & referrals
 18,87.9,3,2,0.28504485,Low,Monitor
-1,60.15,1,3,0.74601704,High,Discount or plan optimization
+1,60.15,1,3,0.74601704,High,Discount or pricing optimization
 58,61.05,2,1,0.019998895,Low,Monitor
 71,104.05,3,0,0.06791151,Low,Loyalty rewards & referrals
 35,99.25,4,0,0.32459202,Low,Loyalty rewards & referrals
@@ -1200,7 +1200,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 53,94.25,3,0,0.26641232,Low,Loyalty rewards & referrals
 60,25.0,0,1,0.004889383,Low,Monitor
 18,25.55,0,3,0.16063271,Low,Monitor
-1,74.9,0,3,0.81523716,High,Discount or plan optimization
+1,74.9,0,3,0.81523716,High,Discount or pricing optimization
 3,70.15,0,3,0.52945507,Medium,Monitor
 9,69.4,3,2,0.14575507,Low,Monitor
 1,80.25,1,2,0.853022,High,Monitor
@@ -1218,7 +1218,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 17,65.75,2,2,0.14178076,Low,Monitor
 9,24.6,0,3,0.24256158,Low,Monitor
 64,69.25,4,0,0.0070229764,Low,Loyalty rewards & referrals
-2,75.9,0,3,0.73831695,High,Discount or plan optimization
+2,75.9,0,3,0.73831695,High,Discount or pricing optimization
 1,45.85,0,3,0.59214854,Medium,Monitor
 16,49.95,3,2,0.30788642,Low,Monitor
 72,24.65,0,1,0.0017425356,Low,Monitor
@@ -1231,14 +1231,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 70,24.7,0,1,0.0027156803,Low,Monitor
 54,105.85,5,0,0.43155324,Medium,Monitor
 61,98.3,4,0,0.037760384,Low,Loyalty rewards & referrals
-3,76.95,0,3,0.7100803,High,Discount or plan optimization
+3,76.95,0,3,0.7100803,High,Discount or pricing optimization
 13,19.45,0,3,0.024617273,Low,Monitor
 16,96.15,2,2,0.7087375,High,Monitor
 3,58.7,2,2,0.3890937,Low,Monitor
 25,20.15,0,3,0.03922403,Low,Monitor
 30,64.5,2,2,0.04336547,Low,Monitor
 21,28.5,1,3,0.24705799,Low,Monitor
-1,45.3,0,3,0.738153,High,Discount or plan optimization
+1,45.3,0,3,0.738153,High,Discount or pricing optimization
 15,19.4,0,3,0.35312852,Low,Monitor
 23,90.45,2,2,0.43515092,Medium,Feature engagement nudges
 45,105.15,4,0,0.28330335,Low,Loyalty rewards & referrals
@@ -1250,7 +1250,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,19.45,0,3,0.53274727,Medium,Monitor
 7,79.3,1,2,0.6946867,High,Monitor
 55,88.8,3,0,0.03840215,Low,Loyalty rewards & referrals
-2,30.9,1,3,0.6470369,High,Discount or plan optimization
+2,30.9,1,3,0.6470369,High,Discount or pricing optimization
 72,85.9,5,0,0.0032460855,Low,Loyalty rewards & referrals
 45,34.2,1,1,0.11513553,Low,Monitor
 47,20.15,0,1,0.010529478,Low,Monitor
@@ -1292,7 +1292,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 6,44.75,0,3,0.5040206,Medium,Monitor
 70,80.6,4,0,0.013066738,Low,Loyalty rewards & referrals
 20,80.7,1,2,0.25096068,Low,Monitor
-5,75.6,0,3,0.62028575,High,Discount or plan optimization
+5,75.6,0,3,0.62028575,High,Discount or pricing optimization
 24,57.6,5,2,0.052167624,Low,Monitor
 11,44.05,0,3,0.3451982,Low,Monitor
 72,110.6,5,0,0.007041132,Low,Loyalty rewards & referrals
@@ -1320,7 +1320,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 10,19.95,0,3,0.13606595,Low,Monitor
 71,24.65,0,1,0.0025807826,Low,Monitor
 4,20.35,0,3,0.17508402,Low,Monitor
-1,69.25,0,3,0.93422157,High,Discount or plan optimization
+1,69.25,0,3,0.93422157,High,Discount or pricing optimization
 43,51.25,4,0,0.041893683,Low,Loyalty rewards & referrals
 59,99.5,3,0,0.30645436,Low,Loyalty rewards & referrals
 23,54.25,2,2,0.2217497,Low,Monitor
@@ -1329,7 +1329,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,25.15,0,3,0.46641904,Medium,Monitor
 69,23.95,0,1,0.0023202666,Low,Monitor
 50,35.4,2,1,0.03434897,Low,Monitor
-1,25.2,0,3,0.8921179,High,Discount or plan optimization
+1,25.2,0,3,0.8921179,High,Discount or pricing optimization
 2,45.0,0,3,0.56229174,Medium,Monitor
 15,75.35,1,2,0.5180913,Medium,Feature engagement nudges
 31,20.4,0,1,0.003986668,Low,Monitor
@@ -1356,7 +1356,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 9,94.75,2,2,0.78260255,High,Monitor
 13,95.05,2,2,0.6579423,High,Monitor
 4,78.45,1,2,0.79148513,High,Monitor
-4,70.2,0,3,0.6010381,High,Discount or plan optimization
+4,70.2,0,3,0.6010381,High,Discount or pricing optimization
 72,92.0,6,0,0.0051278602,Low,Loyalty rewards & referrals
 51,85.5,6,0,0.021933457,Low,Loyalty rewards & referrals
 59,41.05,2,1,0.25719783,Low,Monitor
@@ -1399,7 +1399,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,35.0,1,3,0.39835095,Low,Monitor
 8,66.25,2,2,0.17917709,Low,Monitor
 35,23.3,0,1,0.010469407,Low,Monitor
-1,76.0,0,3,0.89970374,High,Discount or plan optimization
+1,76.0,0,3,0.89970374,High,Discount or pricing optimization
 66,25.3,0,1,0.004756049,Low,Monitor
 8,44.55,3,2,0.027582984,Low,Monitor
 71,104.1,4,0,0.058332283,Low,Loyalty rewards & referrals
@@ -1457,7 +1457,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 5,85.3,2,2,0.805362,High,Monitor
 22,95.9,3,2,0.32863852,Low,Monitor
 36,20.0,0,1,0.009699953,Low,Monitor
-4,70.4,0,3,0.679088,High,Discount or plan optimization
+4,70.4,0,3,0.679088,High,Discount or pricing optimization
 9,64.95,3,2,0.14334139,Low,Monitor
 1,74.6,1,2,0.6812926,High,Monitor
 12,49.2,1,3,0.29589102,Low,Monitor
@@ -1499,7 +1499,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 49,55.35,1,1,0.11238183,Low,Monitor
 45,102.15,3,0,0.13905726,Low,Loyalty rewards & referrals
 18,71.1,0,3,0.33016092,Low,Monitor
-1,74.7,0,3,0.7735642,High,Discount or plan optimization
+1,74.7,0,3,0.7735642,High,Discount or pricing optimization
 68,54.1,4,0,0.010362962,Low,Loyalty rewards & referrals
 54,19.65,0,1,0.020903619,Low,Monitor
 23,88.45,3,2,0.25322488,Low,Monitor
@@ -1507,7 +1507,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,80.4,5,0,0.0055751195,Low,Loyalty rewards & referrals
 67,19.25,0,1,0.0030806814,Low,Monitor
 14,84.8,1,2,0.5836677,Medium,Feature engagement nudges
-1,25.8,0,3,0.8330551,High,Discount or plan optimization
+1,25.8,0,3,0.8330551,High,Discount or pricing optimization
 63,19.5,0,1,0.005905051,Low,Monitor
 41,68.6,3,2,0.08016849,Low,Monitor
 17,92.6,2,2,0.7199301,High,Monitor
@@ -1537,7 +1537,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 63,80.3,2,0,0.076387584,Low,Loyalty rewards & referrals
 72,19.85,0,1,0.0021361369,Low,Monitor
 46,21.1,0,1,0.015493491,Low,Monitor
-5,69.95,0,3,0.6755577,High,Discount or plan optimization
+5,69.95,0,3,0.6755577,High,Discount or pricing optimization
 30,50.0,1,3,0.044963114,Low,Monitor
 63,104.75,4,0,0.039317418,Low,Loyalty rewards & referrals
 60,19.85,0,1,0.013858147,Low,Monitor
@@ -1555,7 +1555,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 16,95.6,3,2,0.4184119,Medium,Feature engagement nudges
 2,20.35,0,3,0.101430774,Low,Monitor
 39,45.05,3,2,0.04719712,Low,Monitor
-1,74.95,0,3,0.81523716,High,Discount or plan optimization
+1,74.95,0,3,0.81523716,High,Discount or pricing optimization
 7,34.65,2,3,0.2534976,Low,Monitor
 4,69.35,0,3,0.50336444,Medium,Monitor
 10,95.35,2,2,0.75794333,High,Monitor
@@ -1566,7 +1566,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 15,46.3,0,3,0.36604857,Low,Monitor
 23,20.4,0,3,0.003603918,Low,Monitor
 1,20.05,0,3,0.3731392,Low,Monitor
-3,45.0,0,3,0.7158515,High,Discount or plan optimization
+3,45.0,0,3,0.7158515,High,Discount or pricing optimization
 47,96.1,4,0,0.3460094,Low,Loyalty rewards & referrals
 15,19.65,0,3,0.0397739,Low,Monitor
 66,99.5,4,0,0.5344694,Medium,Monitor
@@ -1656,7 +1656,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 68,70.8,3,0,0.029346548,Low,Loyalty rewards & referrals
 47,25.4,0,1,0.12846112,Low,Monitor
 65,108.8,4,0,0.14084284,Low,Loyalty rewards & referrals
-5,69.75,0,3,0.644098,High,Discount or plan optimization
+5,69.75,0,3,0.644098,High,Discount or pricing optimization
 51,94.65,2,0,0.57454467,Medium,Monitor
 46,96.05,2,2,0.28499514,Low,Monitor
 9,76.85,0,2,0.5300277,Medium,Feature engagement nudges
@@ -1664,7 +1664,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 14,24.8,0,3,0.04064989,Low,Monitor
 45,115.65,6,0,0.2826604,Low,Loyalty rewards & referrals
 8,74.6,0,3,0.53755474,Medium,Monitor
-1,50.15,1,3,0.6389331,High,Discount or plan optimization
+1,50.15,1,3,0.6389331,High,Discount or pricing optimization
 66,103.15,5,0,0.2777842,Low,Loyalty rewards & referrals
 72,72.1,4,0,0.0046267086,Low,Loyalty rewards & referrals
 41,113.6,6,0,0.60779995,High,Monitor
@@ -1688,7 +1688,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 60,19.65,0,1,0.013087773,Low,Monitor
 39,25.25,0,1,0.07512296,Low,Monitor
 72,114.45,6,0,0.0076363613,Low,Loyalty rewards & referrals
-1,34.7,1,3,0.7366617,High,Discount or plan optimization
+1,34.7,1,3,0.7366617,High,Discount or pricing optimization
 54,70.7,3,0,0.06465986,Low,Loyalty rewards & referrals
 3,85.3,1,2,0.7781683,High,Monitor
 63,75.55,5,0,0.014198519,Low,Loyalty rewards & referrals
@@ -1724,8 +1724,8 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 31,71.05,3,2,0.13944156,Low,Monitor
 45,81.65,5,0,0.010781912,Low,Loyalty rewards & referrals
 64,89.45,3,0,0.044363935,Low,Loyalty rewards & referrals
-1,59.85,1,3,0.6188424,High,Discount or plan optimization
-1,69.6,0,3,0.91735053,High,Discount or plan optimization
+1,59.85,1,3,0.6188424,High,Discount or pricing optimization
+1,69.6,0,3,0.91735053,High,Discount or pricing optimization
 61,99.0,3,0,0.09455305,Low,Loyalty rewards & referrals
 1,19.05,0,3,0.1007951,Low,Monitor
 9,45.4,2,3,0.5683495,Medium,Monitor
@@ -1733,7 +1733,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,19.5,0,3,0.3301157,Low,Monitor
 7,44.25,0,3,0.32436818,Low,Monitor
 66,90.55,3,0,0.13177647,Low,Loyalty rewards & referrals
-1,69.9,0,3,0.8463301,High,Discount or plan optimization
+1,69.9,0,3,0.8463301,High,Discount or pricing optimization
 40,20.4,0,1,0.03212425,Low,Monitor
 16,71.4,3,2,0.14144903,Low,Monitor
 2,87.15,2,2,0.8317325,High,Monitor
@@ -1757,7 +1757,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 50,54.9,1,1,0.06081213,Low,Monitor
 58,24.45,0,1,0.016939955,Low,Monitor
 35,89.65,2,2,0.12643263,Low,Monitor
-2,45.4,0,3,0.647641,High,Discount or plan optimization
+2,45.4,0,3,0.647641,High,Discount or pricing optimization
 63,75.7,4,0,0.0068066353,Low,Loyalty rewards & referrals
 58,110.65,5,0,0.32833642,Low,Loyalty rewards & referrals
 27,20.55,0,3,0.0087067075,Low,Monitor
@@ -1777,7 +1777,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,20.15,0,3,0.050243527,Low,Monitor
 60,104.35,4,0,0.25098342,Low,Loyalty rewards & referrals
 26,66.05,2,2,0.16809551,Low,Monitor
-1,71.65,0,3,0.7722599,High,Discount or plan optimization
+1,71.65,0,3,0.7722599,High,Discount or pricing optimization
 4,20.35,0,3,0.17508402,Low,Monitor
 68,92.2,6,0,0.019013211,Low,Loyalty rewards & referrals
 38,84.25,3,2,0.53613406,Medium,Feature engagement nudges
@@ -1828,8 +1828,8 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 22,63.55,3,2,0.2463021,Low,Monitor
 57,44.85,2,1,0.592295,Medium,Monitor
 1,47.95,1,3,0.50313103,Medium,Monitor
-1,45.1,0,3,0.8092258,High,Discount or plan optimization
-1,45.0,0,3,0.6097486,High,Discount or plan optimization
+1,45.1,0,3,0.8092258,High,Discount or pricing optimization
+1,45.0,0,3,0.6097486,High,Discount or pricing optimization
 24,96.0,3,2,0.5318107,Medium,Feature engagement nudges
 1,20.05,0,3,0.33498794,Low,Monitor
 54,90.05,2,0,0.29115278,Low,Loyalty rewards & referrals
@@ -1845,9 +1845,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 38,19.3,0,1,0.012141576,Low,Monitor
 10,45.55,0,3,0.49510187,Medium,Monitor
 47,67.45,3,0,0.31845465,Low,Loyalty rewards & referrals
-2,35.1,1,3,0.65953857,High,Discount or plan optimization
+2,35.1,1,3,0.65953857,High,Discount or pricing optimization
 1,46.2,0,3,0.5528132,Medium,Monitor
-1,45.15,0,3,0.6097486,High,Discount or plan optimization
+1,45.15,0,3,0.6097486,High,Discount or pricing optimization
 1,43.3,3,2,0.8615271,High,Monitor
 46,20.1,0,1,0.0045878645,Low,Monitor
 38,57.15,2,2,0.4686657,Medium,Feature engagement nudges
@@ -1873,7 +1873,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 47,95.2,2,0,0.119220175,Low,Loyalty rewards & referrals
 72,88.55,6,0,0.0020393042,Low,Loyalty rewards & referrals
 3,20.75,0,3,0.09167494,Low,Monitor
-1,70.05,0,3,0.8268383,High,Discount or plan optimization
+1,70.05,0,3,0.8268383,High,Discount or pricing optimization
 2,86.0,1,2,0.71431804,High,Monitor
 26,44.65,3,2,0.13763286,Low,Monitor
 29,60.2,2,2,0.055902187,Low,Monitor
@@ -1885,7 +1885,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 23,55.8,2,2,0.037662,Low,Monitor
 14,31.1,1,3,0.13097349,Low,Monitor
 1,21.0,0,3,0.49827352,Medium,Monitor
-1,45.1,0,3,0.7608381,High,Discount or plan optimization
+1,45.1,0,3,0.7608381,High,Discount or pricing optimization
 4,50.95,3,2,0.45028877,Medium,Feature engagement nudges
 16,69.1,3,2,0.24072811,Low,Monitor
 46,43.95,2,1,0.18349281,Low,Monitor
@@ -1948,7 +1948,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 14,50.2,1,3,0.12923539,Low,Monitor
 20,95.5,3,2,0.35068658,Low,Monitor
 1,75.35,1,2,0.83298945,High,Monitor
-1,75.45,0,3,0.83298945,High,Discount or plan optimization
+1,75.45,0,3,0.83298945,High,Discount or pricing optimization
 49,95.4,2,0,0.30534208,Low,Loyalty rewards & referrals
 72,101.3,4,0,0.0072208857,Low,Loyalty rewards & referrals
 46,53.1,1,1,0.25142384,Low,Monitor
@@ -1987,9 +1987,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 16,84.75,1,2,0.7141953,High,Monitor
 45,78.75,4,0,0.06864926,Low,Loyalty rewards & referrals
 17,83.55,2,2,0.41405165,Medium,Feature engagement nudges
-1,45.7,0,3,0.72329134,High,Discount or plan optimization
+1,45.7,0,3,0.72329134,High,Discount or pricing optimization
 22,19.6,0,3,0.013034665,Low,Monitor
-1,69.95,0,3,0.8824017,High,Discount or plan optimization
+1,69.95,0,3,0.8824017,High,Discount or pricing optimization
 67,67.85,4,0,0.009016602,Low,Loyalty rewards & referrals
 67,105.65,4,0,0.044189364,Low,Loyalty rewards & referrals
 2,44.6,2,3,0.57689327,Medium,Monitor
@@ -2004,7 +2004,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 2,80.2,1,2,0.63246703,High,Monitor
 4,87.1,2,2,0.83191854,High,Monitor
 70,79.25,5,0,0.013204045,Low,Loyalty rewards & referrals
-5,75.9,0,3,0.7228539,High,Discount or plan optimization
+5,75.9,0,3,0.7228539,High,Discount or pricing optimization
 53,85.7,5,0,0.13579014,Low,Loyalty rewards & referrals
 47,98.75,4,0,0.483753,Medium,Monitor
 31,20.1,0,1,0.015391298,Low,Monitor
@@ -2030,14 +2030,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,20.2,0,3,0.3817787,Low,Monitor
 41,60.3,3,2,0.1559471,Low,Monitor
 43,63.95,3,2,0.20840412,Low,Monitor
-1,74.3,0,3,0.7574113,High,Discount or plan optimization
-1,70.6,0,3,0.79038143,High,Discount or plan optimization
+1,74.3,0,3,0.7574113,High,Discount or pricing optimization
+1,70.6,0,3,0.79038143,High,Discount or pricing optimization
 26,90.8,2,2,0.5127595,Medium,Feature engagement nudges
 22,79.35,1,2,0.42614666,Medium,Feature engagement nudges
 71,90.55,6,0,0.005201195,Low,Loyalty rewards & referrals
 7,19.45,0,3,0.0142824175,Low,Monitor
 28,64.45,3,2,0.14712901,Low,Monitor
-16,69.65,0,3,0.6902599,High,Discount or plan optimization
+16,69.65,0,3,0.6902599,High,Discount or pricing optimization
 7,19.5,0,3,0.031211246,Low,Monitor
 69,110.5,5,0,0.023146225,Low,Loyalty rewards & referrals
 1,24.7,0,3,0.49335212,Medium,Monitor
@@ -2071,14 +2071,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 43,108.15,5,0,0.6862664,High,Monitor
 56,101.05,3,0,0.46152133,Medium,Monitor
 14,59.1,2,2,0.07391398,Low,Monitor
-1,71.35,0,3,0.7813811,High,Discount or plan optimization
+1,71.35,0,3,0.7813811,High,Discount or pricing optimization
 16,55.85,2,2,0.108822055,Low,Monitor
 70,106.05,4,0,0.5189973,Medium,Monitor
 72,84.1,5,0,0.0040536798,Low,Loyalty rewards & referrals
 23,75.3,1,2,0.20417483,Low,Monitor
 21,24.7,0,3,0.043190673,Low,Monitor
-1,20.15,0,3,0.62240225,High,Discount or plan optimization
-1,69.75,0,3,0.8591092,High,Discount or plan optimization
+1,20.15,0,3,0.62240225,High,Discount or pricing optimization
+1,69.75,0,3,0.8591092,High,Discount or pricing optimization
 32,93.2,2,2,0.47304258,Medium,Feature engagement nudges
 17,80.85,1,2,0.4649469,Medium,Feature engagement nudges
 4,33.65,2,3,0.53529954,Medium,Monitor
@@ -2099,7 +2099,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,80.55,1,2,0.320204,Low,Monitor
 11,70.2,0,3,0.47700164,Medium,Monitor
 8,85.2,1,2,0.7844012,High,Monitor
-3,75.25,0,3,0.6621489,High,Discount or plan optimization
+3,75.25,0,3,0.6621489,High,Discount or pricing optimization
 55,59.45,2,1,0.079792134,Low,Monitor
 33,93.35,3,2,0.2734233,Low,Monitor
 46,44.95,0,1,0.10098289,Low,Monitor
@@ -2123,12 +2123,12 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,44.45,0,3,0.45464817,Medium,Monitor
 40,42.35,3,1,0.13470432,Low,Monitor
 41,74.55,4,0,0.15009312,Low,Loyalty rewards & referrals
-1,75.3,0,3,0.8348555,High,Discount or plan optimization
+1,75.3,0,3,0.8348555,High,Discount or pricing optimization
 51,94.8,3,0,0.36800572,Low,Loyalty rewards & referrals
 42,48.15,4,0,0.022255389,Low,Loyalty rewards & referrals
 23,19.65,0,3,0.010170964,Low,Monitor
-1,70.55,0,3,0.7899385,High,Discount or plan optimization
-1,20.15,0,3,0.62240225,High,Discount or plan optimization
+1,70.55,0,3,0.7899385,High,Discount or pricing optimization
+1,20.15,0,3,0.62240225,High,Discount or pricing optimization
 56,106.6,4,0,0.1567207,Low,Loyalty rewards & referrals
 15,91.0,2,2,0.5517977,Medium,Feature engagement nudges
 12,25.4,0,3,0.014556214,Low,Monitor
@@ -2162,7 +2162,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 13,20.2,0,3,0.02199222,Low,Monitor
 59,94.05,4,0,0.17149657,Low,Loyalty rewards & referrals
 13,95.25,2,2,0.65459156,High,Monitor
-7,74.4,0,3,0.68805254,High,Discount or plan optimization
+7,74.4,0,3,0.68805254,High,Discount or pricing optimization
 62,81.0,5,0,0.003481867,Low,Loyalty rewards & referrals
 21,60.25,3,2,0.113185324,Low,Monitor
 2,60.85,2,2,0.33349434,Low,Monitor
@@ -2223,7 +2223,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 23,34.6,2,3,0.023299368,Low,Monitor
 58,19.55,0,1,0.120891176,Low,Monitor
 70,104.45,4,0,0.10372211,Low,Loyalty rewards & referrals
-4,70.5,0,3,0.663069,High,Discount or plan optimization
+4,70.5,0,3,0.663069,High,Discount or pricing optimization
 45,20.35,0,1,0.0033519748,Low,Monitor
 10,70.0,0,3,0.41393286,Medium,Monitor
 36,19.45,0,1,0.0060776174,Low,Monitor
@@ -2263,13 +2263,13 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 52,104.45,5,0,0.40037367,Medium,Monitor
 72,113.65,6,0,0.0031794673,Low,Loyalty rewards & referrals
 40,20.6,0,1,0.006079418,Low,Monitor
-1,70.9,0,3,0.80195546,High,Discount or plan optimization
+1,70.9,0,3,0.80195546,High,Discount or pricing optimization
 3,86.85,2,2,0.84265715,High,Monitor
 40,91.55,2,2,0.32325107,Low,Monitor
 1,49.85,1,3,0.34988952,Low,Monitor
 30,19.8,0,3,0.010374,Low,Monitor
 23,99.85,4,2,0.8317099,High,Monitor
-1,74.5,0,3,0.76445556,High,Discount or plan optimization
+1,74.5,0,3,0.76445556,High,Discount or pricing optimization
 44,104.15,4,0,0.50139487,Medium,Monitor
 65,109.15,5,0,0.5513436,Medium,Monitor
 7,48.2,1,3,0.588591,Medium,Monitor
@@ -2277,7 +2277,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 8,100.15,3,2,0.85025215,High,Monitor
 16,65.2,2,2,0.35271373,Low,Monitor
 66,99.5,3,0,0.52748656,Medium,Monitor
-1,71.55,0,3,0.764243,High,Discount or plan optimization
+1,71.55,0,3,0.764243,High,Discount or pricing optimization
 3,55.9,2,2,0.3381257,Low,Monitor
 53,93.9,3,0,0.49678886,Medium,Monitor
 8,64.4,3,2,0.12417551,Low,Monitor
@@ -2289,15 +2289,15 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 54,91.3,6,0,0.012147285,Low,Loyalty rewards & referrals
 72,85.95,5,0,0.0030164432,Low,Loyalty rewards & referrals
 12,106.7,4,2,0.27625522,Low,Monitor
-1,25.15,0,3,0.68451893,High,Discount or plan optimization
-1,45.2,0,3,0.8092258,High,Discount or plan optimization
+1,25.15,0,3,0.68451893,High,Discount or pricing optimization
+1,45.2,0,3,0.8092258,High,Discount or pricing optimization
 54,110.35,5,0,0.49667275,Medium,Monitor
 69,79.2,1,1,0.031177644,Low,Monitor
 48,55.5,2,1,0.02574869,Low,Monitor
 48,103.25,4,0,0.14830235,Low,Loyalty rewards & referrals
 8,90.25,2,2,0.8161803,High,Monitor
 71,91.25,6,0,0.0046458202,Low,Loyalty rewards & referrals
-2,47.8,1,3,0.7119109,High,Discount or plan optimization
+2,47.8,1,3,0.7119109,High,Discount or pricing optimization
 67,100.9,4,0,0.18588294,Low,Loyalty rewards & referrals
 34,97.7,3,2,0.22461845,Low,Monitor
 3,69.85,0,3,0.5210413,Medium,Monitor
@@ -2360,7 +2360,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,44.75,0,3,0.529673,Medium,Monitor
 14,82.65,2,2,0.45633215,Medium,Feature engagement nudges
 18,93.9,3,2,0.4174286,Medium,Feature engagement nudges
-1,70.15,0,3,0.8057183,High,Discount or plan optimization
+1,70.15,0,3,0.8057183,High,Discount or pricing optimization
 1,85.55,2,2,0.8392865,High,Monitor
 72,117.15,6,0,0.008466717,Low,Loyalty rewards & referrals
 64,99.25,4,0,0.036138862,Low,Loyalty rewards & referrals
@@ -2382,7 +2382,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 3,29.65,1,3,0.23527372,Low,Monitor
 43,50.2,1,1,0.11046888,Low,Monitor
 5,105.3,4,2,0.5358784,Medium,Feature engagement nudges
-1,55.45,1,3,0.6977182,High,Discount or plan optimization
+1,55.45,1,3,0.6977182,High,Discount or pricing optimization
 71,85.45,5,0,0.097680554,Low,Loyalty rewards & referrals
 8,19.8,0,3,0.16269,Low,Monitor
 8,59.25,1,3,0.2501065,Low,Monitor
@@ -2416,16 +2416,16 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 11,53.8,2,2,0.10034662,Low,Monitor
 4,38.55,2,3,0.32473102,Low,Monitor
 68,39.9,2,1,0.062832125,Low,Monitor
-1,70.05,0,3,0.83781534,High,Discount or plan optimization
+1,70.05,0,3,0.83781534,High,Discount or pricing optimization
 18,20.1,0,3,0.023629572,Low,Monitor
 57,112.95,5,0,0.07065948,Low,Loyalty rewards & referrals
 26,20.3,0,3,0.035433605,Low,Monitor
 17,35.65,2,3,0.24332874,Low,Monitor
-1,35.9,1,3,0.75772667,High,Discount or plan optimization
+1,35.9,1,3,0.75772667,High,Discount or pricing optimization
 38,99.25,3,0,0.5034703,Medium,Monitor
 59,82.95,3,0,0.10635447,Low,Loyalty rewards & referrals
 30,55.65,2,2,0.0047150874,Low,Monitor
-2,24.45,0,3,0.7687568,High,Discount or plan optimization
+2,24.45,0,3,0.7687568,High,Discount or pricing optimization
 50,25.2,0,1,0.037251938,Low,Monitor
 9,50.8,4,2,0.12021695,Low,Monitor
 3,19.65,0,3,0.13693477,Low,Monitor
@@ -2447,7 +2447,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 72,110.45,5,0,0.005993329,Low,Loyalty rewards & referrals
 28,106.1,4,0,0.30502522,Low,Loyalty rewards & referrals
 15,74.2,0,2,0.75704205,High,Monitor
-4,74.45,0,3,0.6448519,High,Discount or plan optimization
+4,74.45,0,3,0.6448519,High,Discount or pricing optimization
 71,24.55,0,1,0.018584438,Low,Monitor
 5,89.35,3,2,0.7723303,High,Monitor
 47,24.55,0,1,0.013292361,Low,Monitor
@@ -2458,8 +2458,8 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 70,19.7,0,1,0.015276737,Low,Monitor
 1,70.45,4,2,0.5051377,Medium,Feature engagement nudges
 8,85.65,1,2,0.7040601,High,Monitor
-1,77.15,0,3,0.9005642,High,Discount or plan optimization
-1,35.25,1,3,0.6276568,High,Discount or plan optimization
+1,77.15,0,3,0.9005642,High,Discount or pricing optimization
+1,35.25,1,3,0.6276568,High,Discount or pricing optimization
 60,20.55,0,1,0.00785149,Low,Monitor
 49,97.95,3,0,0.23683435,Low,Loyalty rewards & referrals
 4,48.55,3,2,0.5896836,Medium,Feature engagement nudges
@@ -2504,14 +2504,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,24.5,0,1,0.021875083,Low,Monitor
 64,110.5,5,0,0.016660314,Low,Loyalty rewards & referrals
 72,25.25,0,1,0.0021946765,Low,Monitor
-1,74.25,0,3,0.77013373,High,Discount or plan optimization
+1,74.25,0,3,0.77013373,High,Discount or pricing optimization
 29,90.1,3,2,0.0813915,Low,Monitor
 23,68.75,4,2,0.02974114,Low,Monitor
 52,19.2,0,1,0.009372367,Low,Monitor
 25,89.7,2,2,0.6641561,High,Monitor
 64,115.1,6,0,0.012204343,Low,Loyalty rewards & referrals
 16,96.4,2,2,0.7011122,High,Monitor
-1,69.5,0,3,0.8932415,High,Discount or plan optimization
+1,69.5,0,3,0.8932415,High,Discount or pricing optimization
 24,99.65,3,2,0.7164465,High,Monitor
 2,91.45,2,2,0.61547047,High,Monitor
 34,84.75,6,0,0.023161253,Low,Loyalty rewards & referrals
@@ -2583,7 +2583,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 44,19.6,0,1,0.049059097,Low,Monitor
 27,20.05,0,3,0.007176284,Low,Monitor
 8,49.4,1,3,0.36747208,Low,Monitor
-3,76.05,0,3,0.7784493,High,Discount or plan optimization
+3,76.05,0,3,0.7784493,High,Discount or pricing optimization
 25,88.4,3,2,0.36642626,Low,Monitor
 57,100.6,3,0,0.26383695,Low,Loyalty rewards & referrals
 12,19.45,0,3,0.10362995,Low,Monitor
@@ -2594,14 +2594,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,109.6,5,0,0.1969822,Low,Loyalty rewards & referrals
 7,75.15,1,2,0.6003838,High,Monitor
 72,73.0,5,0,0.0054013617,Low,Loyalty rewards & referrals
-1,70.1,0,3,0.8481741,High,Discount or plan optimization
+1,70.1,0,3,0.8481741,High,Discount or pricing optimization
 72,98.65,4,0,0.007860566,Low,Loyalty rewards & referrals
 64,111.45,5,0,0.040891033,Low,Loyalty rewards & referrals
 72,114.9,6,0,0.0055996003,Low,Loyalty rewards & referrals
 29,100.55,3,2,0.35906455,Low,Monitor
 13,20.4,0,3,0.004136311,Low,Monitor
 31,104.35,4,0,0.4195142,Medium,Monitor
-1,69.75,0,3,0.90175736,High,Discount or plan optimization
+1,69.75,0,3,0.90175736,High,Discount or pricing optimization
 7,34.5,2,3,0.46323004,Medium,Monitor
 61,105.55,4,0,0.52754015,Medium,Monitor
 39,30.1,1,1,0.5159183,Medium,Monitor
@@ -2671,9 +2671,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 4,20.05,0,3,0.21968876,Low,Monitor
 42,20.7,0,1,0.003658181,Low,Monitor
 29,20.35,0,3,0.007738668,Low,Monitor
-4,70.05,0,3,0.68397725,High,Discount or plan optimization
+4,70.05,0,3,0.68397725,High,Discount or pricing optimization
 30,19.7,0,3,0.014179923,Low,Monitor
-4,74.65,0,3,0.68365145,High,Discount or plan optimization
+4,74.65,0,3,0.68365145,High,Discount or pricing optimization
 71,85.45,6,0,0.0040525305,Low,Loyalty rewards & referrals
 46,40.4,3,1,0.013995754,Low,Monitor
 4,50.4,0,3,0.3942066,Low,Monitor
@@ -2727,7 +2727,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 49,106.65,4,0,0.3616075,Low,Loyalty rewards & referrals
 63,108.25,5,0,0.12649812,Low,Loyalty rewards & referrals
 4,20.4,0,3,0.06991271,Low,Monitor
-1,55.3,1,3,0.6252422,High,Discount or plan optimization
+1,55.3,1,3,0.6252422,High,Discount or pricing optimization
 11,20.25,0,3,0.07100814,Low,Monitor
 52,72.95,0,1,0.18068336,Low,Monitor
 60,89.45,2,0,0.11630532,Low,Loyalty rewards & referrals
@@ -2815,7 +2815,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 29,94.65,3,2,0.39530888,Low,Monitor
 4,55.2,2,2,0.4047013,Medium,Feature engagement nudges
 53,24.05,0,1,0.07993682,Low,Monitor
-1,74.4,0,3,0.77535796,High,Discount or plan optimization
+1,74.4,0,3,0.77535796,High,Discount or pricing optimization
 41,79.9,5,0,0.27964312,Low,Loyalty rewards & referrals
 39,20.45,0,1,0.0031177076,Low,Monitor
 63,19.25,0,1,0.011222697,Low,Monitor
@@ -2882,7 +2882,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 67,116.1,6,0,0.0998833,Low,Loyalty rewards & referrals
 60,104.95,5,0,0.24379541,Low,Loyalty rewards & referrals
 1,45.05,0,3,0.53663146,Medium,Monitor
-1,71.0,0,3,0.7939858,High,Discount or plan optimization
+1,71.0,0,3,0.7939858,High,Discount or pricing optimization
 58,50.0,4,0,0.031118872,Low,Loyalty rewards & referrals
 47,70.55,0,1,0.44011086,Medium,Monitor
 1,79.7,1,2,0.90399176,High,Monitor
@@ -2894,7 +2894,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 43,26.45,0,1,0.018408181,Low,Monitor
 6,63.4,6,2,0.010899927,Low,Monitor
 71,53.95,5,0,0.015317276,Low,Loyalty rewards & referrals
-1,69.25,0,3,0.93422157,High,Discount or plan optimization
+1,69.25,0,3,0.93422157,High,Discount or pricing optimization
 72,95.1,3,0,0.038733933,Low,Loyalty rewards & referrals
 6,74.1,1,2,0.5047785,Medium,Feature engagement nudges
 12,35.5,2,3,0.16337687,Low,Monitor
@@ -2921,7 +2921,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 11,74.55,1,2,0.5306107,Medium,Feature engagement nudges
 50,103.05,4,0,0.10032076,Low,Loyalty rewards & referrals
 69,116.0,6,0,0.022723528,Low,Loyalty rewards & referrals
-1,69.9,0,3,0.8463301,High,Discount or plan optimization
+1,69.9,0,3,0.8463301,High,Discount or pricing optimization
 68,95.1,4,0,0.08906434,Low,Loyalty rewards & referrals
 40,40.25,3,1,0.078438565,Low,Monitor
 31,25.75,0,1,0.017742978,Low,Monitor
@@ -2964,7 +2964,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 59,113.75,6,0,0.061642054,Low,Loyalty rewards & referrals
 3,90.4,3,2,0.7363013,High,Monitor
 65,109.3,5,0,0.07515297,Low,Loyalty rewards & referrals
-5,70.25,0,3,0.674447,High,Discount or plan optimization
+5,70.25,0,3,0.674447,High,Discount or pricing optimization
 59,90.3,6,0,0.011306267,Low,Loyalty rewards & referrals
 72,65.25,6,0,0.010722095,Low,Loyalty rewards & referrals
 62,100.15,4,0,0.61930394,High,Monitor
@@ -3037,7 +3037,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,108.6,5,0,0.4357939,Medium,Monitor
 1,49.9,1,3,0.34988952,Low,Monitor
 46,30.3,1,1,0.11650582,Low,Monitor
-2,30.4,1,3,0.8397264,High,Discount or plan optimization
+2,30.4,1,3,0.8397264,High,Discount or pricing optimization
 1,45.4,0,3,0.5670557,Medium,Monitor
 48,65.65,3,0,0.10695846,Low,Loyalty rewards & referrals
 61,103.3,4,0,0.09276891,Low,Loyalty rewards & referrals
@@ -3097,7 +3097,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 55,94.45,3,0,0.16018648,Low,Loyalty rewards & referrals
 58,79.8,1,1,0.11198328,Low,Monitor
 5,54.2,2,2,0.4428231,Medium,Feature engagement nudges
-1,19.45,0,3,0.8019614,High,Discount or plan optimization
+1,19.45,0,3,0.8019614,High,Discount or pricing optimization
 9,74.05,0,3,0.5608035,Medium,Monitor
 26,49.15,1,3,0.12779117,Low,Monitor
 50,19.4,0,1,0.014682676,Low,Monitor
@@ -3130,9 +3130,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 70,51.05,4,0,0.042546168,Low,Loyalty rewards & referrals
 36,19.2,0,1,0.025759242,Low,Monitor
 38,99.55,3,0,0.6328393,High,Monitor
-17,70.0,0,3,0.64060974,High,Discount or plan optimization
+17,70.0,0,3,0.64060974,High,Discount or pricing optimization
 41,109.1,5,0,0.1685992,Low,Loyalty rewards & referrals
-1,45.3,0,3,0.7083708,High,Discount or plan optimization
+1,45.3,0,3,0.7083708,High,Discount or pricing optimization
 2,29.85,1,3,0.59582025,Medium,Monitor
 14,76.45,1,2,0.56376326,Medium,Feature engagement nudges
 2,95.1,4,2,0.7374395,High,Monitor
@@ -3177,9 +3177,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 3,20.0,0,3,0.14751919,Low,Monitor
 64,81.3,5,0,0.0070102983,Low,Loyalty rewards & referrals
 45,95.2,3,0,0.046894282,Low,Loyalty rewards & referrals
-3,36.45,1,3,0.7578047,High,Discount or plan optimization
+3,36.45,1,3,0.7578047,High,Discount or pricing optimization
 71,83.3,5,0,0.0048870053,Low,Loyalty rewards & referrals
-1,25.05,0,3,0.82815427,High,Discount or plan optimization
+1,25.05,0,3,0.82815427,High,Discount or pricing optimization
 58,20.3,0,1,0.017819915,Low,Monitor
 34,89.85,3,2,0.19898903,Low,Monitor
 8,49.85,1,3,0.31595963,Low,Monitor
@@ -3196,7 +3196,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 68,25.5,0,1,0.0018389804,Low,Monitor
 54,104.3,4,0,0.6440929,High,Monitor
 50,79.6,4,0,0.009383243,Low,Loyalty rewards & referrals
-1,55.25,1,3,0.68281615,High,Discount or plan optimization
+1,55.25,1,3,0.68281615,High,Discount or pricing optimization
 72,88.05,6,0,0.0034173748,Low,Loyalty rewards & referrals
 40,20.4,0,1,0.007926576,Low,Monitor
 72,117.6,6,0,0.009796399,Low,Loyalty rewards & referrals
@@ -3227,7 +3227,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 63,19.55,0,1,0.0057694893,Low,Monitor
 15,84.45,6,0,0.18336233,Low,Loyalty rewards & referrals
 36,53.65,2,2,0.050379656,Low,Monitor
-4,29.9,1,3,0.6989925,High,Discount or plan optimization
+4,29.9,1,3,0.6989925,High,Discount or pricing optimization
 24,19.7,0,3,0.0063150083,Low,Monitor
 61,43.7,4,0,0.030803995,Low,Loyalty rewards & referrals
 16,55.3,1,3,0.27630076,Low,Monitor
@@ -3252,7 +3252,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 66,110.6,5,0,0.086605646,Low,Loyalty rewards & referrals
 61,84.9,6,0,0.060608823,Low,Loyalty rewards & referrals
 22,93.2,3,2,0.35138458,Low,Monitor
-1,24.4,0,3,0.6591727,High,Discount or plan optimization
+1,24.4,0,3,0.6591727,High,Discount or pricing optimization
 6,70.55,0,3,0.44709018,Medium,Monitor
 31,78.45,2,2,0.48126376,Medium,Feature engagement nudges
 68,85.0,6,0,0.011153324,Low,Loyalty rewards & referrals
@@ -3288,14 +3288,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 24,55.15,2,2,0.1262897,Low,Monitor
 5,50.95,3,2,0.271984,Low,Monitor
 5,64.0,2,2,0.27252796,Low,Monitor
-1,69.1,0,3,0.8793422,High,Discount or plan optimization
+1,69.1,0,3,0.8793422,High,Discount or pricing optimization
 72,80.2,5,0,0.002959758,Low,Loyalty rewards & referrals
 24,49.3,1,3,0.17215163,Low,Monitor
 42,84.35,5,0,0.02322686,Low,Loyalty rewards & referrals
 4,20.05,0,3,0.065590076,Low,Monitor
 68,117.2,6,0,0.65136284,High,Monitor
 33,20.1,0,1,0.01077694,Low,Monitor
-1,69.6,0,3,0.91735053,High,Discount or plan optimization
+1,69.6,0,3,0.91735053,High,Discount or pricing optimization
 31,103.45,4,0,0.5960484,Medium,Monitor
 4,77.95,1,2,0.7504183,High,Monitor
 69,109.95,5,0,0.2372724,Low,Loyalty rewards & referrals
@@ -3322,7 +3322,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 4,85.65,1,2,0.80726975,High,Monitor
 38,70.15,4,0,0.2903049,Low,Loyalty rewards & referrals
 66,95.3,3,0,0.39588782,Low,Loyalty rewards & referrals
-1,70.25,0,3,0.81382126,High,Discount or plan optimization
+1,70.25,0,3,0.81382126,High,Discount or pricing optimization
 18,50.3,1,3,0.12337071,Low,Monitor
 51,97.8,3,0,0.5755026,Medium,Monitor
 1,46.3,0,3,0.5573403,Medium,Monitor
@@ -3366,7 +3366,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 53,48.7,4,0,0.111999564,Low,Loyalty rewards & referrals
 11,19.25,0,3,0.033684775,Low,Monitor
 57,104.9,4,0,0.49965078,Medium,Monitor
-2,75.45,0,3,0.77952564,High,Discount or plan optimization
+2,75.45,0,3,0.77952564,High,Discount or pricing optimization
 2,54.85,2,2,0.663032,High,Monitor
 71,19.9,0,1,0.0023349172,Low,Monitor
 1,19.4,0,3,0.2776088,Low,Monitor
@@ -3382,7 +3382,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 58,68.4,3,0,0.02893245,Low,Loyalty rewards & referrals
 7,20.65,0,3,0.07558632,Low,Monitor
 65,55.15,2,1,0.030808082,Low,Monitor
-1,70.6,0,3,0.7757231,High,Discount or plan optimization
+1,70.6,0,3,0.7757231,High,Discount or pricing optimization
 56,19.95,0,1,0.053114615,Low,Monitor
 4,19.0,0,3,0.030509574,Low,Monitor
 58,44.1,0,1,0.044958815,Low,Monitor
@@ -3419,7 +3419,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,50.6,1,3,0.5648496,Medium,Monitor
 10,89.5,2,2,0.61395323,High,Monitor
 28,70.4,0,2,0.048908845,Low,Monitor
-1,69.8,0,3,0.88754004,High,Discount or plan optimization
+1,69.8,0,3,0.88754004,High,Discount or pricing optimization
 21,94.3,2,2,0.60941046,High,Monitor
 51,93.8,3,0,0.56932795,Medium,Monitor
 53,19.55,0,1,0.065835156,Low,Monitor
@@ -3488,7 +3488,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 3,29.2,1,3,0.3219621,Low,Monitor
 2,46.6,0,3,0.42922822,Medium,Monitor
 9,85.35,1,2,0.80246145,High,Monitor
-1,75.35,0,3,0.86343825,High,Discount or plan optimization
+1,75.35,0,3,0.86343825,High,Discount or pricing optimization
 25,74.3,1,2,0.2881287,Low,Monitor
 2,69.3,0,3,0.5754187,Medium,Monitor
 43,75.2,1,2,0.5009829,Medium,Feature engagement nudges
@@ -3520,7 +3520,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 11,84.8,1,2,0.65323716,High,Monitor
 50,95.05,3,0,0.41481352,Medium,Monitor
 5,50.35,1,3,0.51624197,Medium,Monitor
-1,74.6,0,3,0.75355864,High,Discount or plan optimization
+1,74.6,0,3,0.75355864,High,Discount or pricing optimization
 16,19.7,0,3,0.19848,Low,Monitor
 2,74.2,1,2,0.6320239,High,Monitor
 17,69.0,3,2,0.16219553,Low,Monitor
@@ -3585,18 +3585,18 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 31,59.7,1,2,0.043455012,Low,Monitor
 50,19.85,0,1,0.013408497,Low,Monitor
 2,86.25,3,2,0.8138591,High,Monitor
-1,45.65,0,3,0.72329134,High,Discount or plan optimization
+1,45.65,0,3,0.72329134,High,Discount or pricing optimization
 8,70.1,0,3,0.40359628,Medium,Monitor
 9,40.75,2,3,0.34668615,Low,Monitor
-2,70.2,0,3,0.6933851,High,Discount or plan optimization
+2,70.2,0,3,0.6933851,High,Discount or pricing optimization
 3,55.35,2,2,0.4859536,Medium,Feature engagement nudges
 25,95.7,3,2,0.4087657,Medium,Feature engagement nudges
-1,46.3,0,3,0.74046445,High,Discount or plan optimization
+1,46.3,0,3,0.74046445,High,Discount or pricing optimization
 45,81.3,5,0,0.077391416,Low,Loyalty rewards & referrals
 51,84.2,2,0,0.6345287,High,Monitor
 55,20.0,0,1,0.12210631,Low,Monitor
 38,66.15,3,2,0.220204,Low,Monitor
-2,45.85,0,3,0.62136704,High,Discount or plan optimization
+2,45.85,0,3,0.62136704,High,Discount or pricing optimization
 38,19.6,0,1,0.07114673,Low,Monitor
 34,49.8,1,1,0.14829023,Low,Monitor
 70,101.75,3,0,0.15164684,Low,Loyalty rewards & referrals
@@ -3624,9 +3624,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 9,69.5,4,2,0.18655401,Low,Monitor
 17,25.15,0,3,0.012194799,Low,Monitor
 4,20.95,0,3,0.12832321,Low,Monitor
-1,49.55,1,3,0.6555247,High,Discount or plan optimization
+1,49.55,1,3,0.6555247,High,Discount or pricing optimization
 24,79.65,1,2,0.18706435,Low,Monitor
-1,71.25,0,3,0.77531624,High,Discount or plan optimization
+1,71.25,0,3,0.77531624,High,Discount or pricing optimization
 72,113.8,6,0,0.0065873717,Low,Loyalty rewards & referrals
 72,24.55,0,1,0.016179105,Low,Monitor
 11,19.7,0,3,0.13123794,Low,Monitor
@@ -3645,7 +3645,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,25.35,0,1,0.0036784706,Low,Monitor
 71,24.65,0,1,0.0035774796,Low,Monitor
 70,19.55,0,1,0.0022862386,Low,Monitor
-1,25.25,0,3,0.88806623,High,Discount or plan optimization
+1,25.25,0,3,0.88806623,High,Discount or pricing optimization
 38,60.0,5,0,0.009734698,Low,Loyalty rewards & referrals
 28,89.9,3,2,0.38476557,Low,Monitor
 32,19.4,0,1,0.11355178,Low,Monitor
@@ -3664,10 +3664,10 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 22,59.75,2,2,0.083735555,Low,Monitor
 44,111.5,5,0,0.24678276,Low,Loyalty rewards & referrals
 33,24.25,0,1,0.13862835,Low,Monitor
-1,75.1,0,3,0.8533969,High,Discount or plan optimization
+1,75.1,0,3,0.8533969,High,Discount or pricing optimization
 54,70.15,2,0,0.030472651,Low,Loyalty rewards & referrals
 42,101.75,3,0,0.68344593,High,Monitor
-1,45.8,0,3,0.72329134,High,Discount or plan optimization
+1,45.8,0,3,0.72329134,High,Discount or pricing optimization
 1,20.5,0,3,0.46137816,Medium,Monitor
 30,70.4,4,2,0.0522452,Low,Monitor
 1,30.55,1,3,0.49715137,Medium,Monitor
@@ -3675,14 +3675,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,20.1,0,3,0.5257471,Medium,Monitor
 9,40.65,2,3,0.33060166,Low,Monitor
 46,101.0,3,0,0.64471775,High,Monitor
-1,69.1,0,3,0.8889847,High,Discount or plan optimization
+1,69.1,0,3,0.8889847,High,Discount or pricing optimization
 71,54.5,2,1,0.008845845,Low,Monitor
 43,75.35,0,1,0.29563788,Low,Monitor
 50,44.45,3,1,0.03768145,Low,Monitor
 13,75.0,0,2,0.4343551,Medium,Feature engagement nudges
 19,100.0,4,2,0.4445069,Medium,Feature engagement nudges
 41,98.05,3,0,0.28107232,Low,Loyalty rewards & referrals
-1,71.15,0,3,0.77531624,High,Discount or plan optimization
+1,71.15,0,3,0.77531624,High,Discount or pricing optimization
 24,54.15,4,2,0.2317308,Low,Monitor
 40,63.9,2,2,0.05032654,Low,Monitor
 3,69.15,3,2,0.25698042,Low,Monitor
@@ -3718,7 +3718,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 23,40.65,3,2,0.099191494,Low,Monitor
 18,20.45,0,3,0.042667307,Low,Monitor
 62,24.8,0,1,0.012502368,Low,Monitor
-1,70.8,0,3,0.80195546,High,Discount or plan optimization
+1,70.8,0,3,0.80195546,High,Discount or pricing optimization
 16,89.05,2,2,0.3769282,Low,Monitor
 3,96.6,2,2,0.7927572,High,Monitor
 67,88.8,6,0,0.082071505,Low,Loyalty rewards & referrals
@@ -3739,7 +3739,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 4,49.35,1,3,0.5178645,Medium,Monitor
 26,75.5,1,2,0.05339358,Low,Monitor
 7,94.25,3,2,0.8406131,High,Monitor
-1,68.95,0,3,0.9059163,High,Discount or plan optimization
+1,68.95,0,3,0.9059163,High,Discount or pricing optimization
 4,58.5,2,2,0.22713633,Low,Monitor
 48,78.9,5,0,0.014308164,Low,Loyalty rewards & referrals
 2,93.85,2,2,0.8169526,High,Monitor
@@ -3748,7 +3748,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 55,59.2,3,0,0.053045712,Low,Loyalty rewards & referrals
 1,29.15,1,3,0.5181089,Medium,Monitor
 1,20.05,0,3,0.3731392,Low,Monitor
-4,76.05,0,3,0.76870704,High,Discount or plan optimization
+4,76.05,0,3,0.76870704,High,Discount or pricing optimization
 1,24.45,0,3,0.5798384,Medium,Monitor
 42,66.5,3,2,0.020304447,Low,Monitor
 1,49.55,1,3,0.37171504,Low,Monitor
@@ -3798,7 +3798,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,20.0,0,3,0.39403242,Low,Monitor
 61,94.1,3,0,0.12388037,Low,Loyalty rewards & referrals
 10,79.85,1,2,0.49368274,Medium,Feature engagement nudges
-1,71.65,0,3,0.7657934,High,Discount or plan optimization
+1,71.65,0,3,0.7657934,High,Discount or pricing optimization
 18,73.55,1,2,0.4998141,Medium,Feature engagement nudges
 24,104.65,4,2,0.753022,High,Monitor
 3,19.3,0,3,0.04103549,Low,Monitor
@@ -3814,7 +3814,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 58,109.1,5,0,0.25181264,Low,Loyalty rewards & referrals
 46,30.75,1,1,0.044347975,Low,Monitor
 72,112.9,6,0,0.15684323,Low,Loyalty rewards & referrals
-1,74.2,0,3,0.783232,High,Discount or plan optimization
+1,74.2,0,3,0.783232,High,Discount or pricing optimization
 6,94.05,3,2,0.85302067,High,Monitor
 72,78.85,5,0,0.0027813811,Low,Loyalty rewards & referrals
 4,55.3,1,3,0.17069544,Low,Monitor
@@ -3835,7 +3835,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 64,25.65,0,1,0.012458674,Low,Monitor
 36,96.5,3,2,0.44846222,Medium,Feature engagement nudges
 27,95.0,2,2,0.3262016,Low,Monitor
-1,70.85,0,3,0.8009253,High,Discount or plan optimization
+1,70.85,0,3,0.8009253,High,Discount or pricing optimization
 35,85.95,5,0,0.07095941,Low,Loyalty rewards & referrals
 4,73.9,1,2,0.7019842,High,Monitor
 8,45.45,0,3,0.47441822,Medium,Monitor
@@ -3871,13 +3871,13 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 22,100.65,3,2,0.69844794,High,Monitor
 21,55.95,4,2,0.19305256,Low,Monitor
 71,116.05,6,0,0.043539356,Low,Loyalty rewards & referrals
-1,45.75,0,3,0.7421829,High,Discount or plan optimization
+1,45.75,0,3,0.7421829,High,Discount or pricing optimization
 26,82.0,4,2,0.051414046,Low,Monitor
 71,65.15,3,0,0.0121106785,Low,Loyalty rewards & referrals
 4,44.8,0,3,0.36630443,Low,Monitor
 12,79.8,1,2,0.39153677,Low,Monitor
 18,88.85,2,2,0.629371,High,Monitor
-3,74.95,0,3,0.6448646,High,Discount or plan optimization
+3,74.95,0,3,0.6448646,High,Discount or pricing optimization
 72,106.85,4,0,0.055908386,Low,Loyalty rewards & referrals
 11,74.95,1,2,0.5044283,Medium,Feature engagement nudges
 1,80.15,1,2,0.84410846,High,Monitor
@@ -3909,7 +3909,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 39,19.9,0,1,0.0061273417,Low,Monitor
 59,81.25,2,0,0.04744869,Low,Loyalty rewards & referrals
 2,69.95,0,3,0.50730836,Medium,Monitor
-1,69.1,0,3,0.91922295,High,Discount or plan optimization
+1,69.1,0,3,0.91922295,High,Discount or pricing optimization
 20,90.2,2,2,0.49813694,Medium,Feature engagement nudges
 6,93.55,2,2,0.8852294,High,Monitor
 71,86.4,2,0,0.006566308,Low,Loyalty rewards & referrals
@@ -3934,8 +3934,8 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,78.65,1,2,0.90771586,High,Monitor
 19,25.15,0,3,0.13355678,Low,Monitor
 7,20.25,0,3,0.101420105,Low,Monitor
-1,42.9,0,3,0.62244076,High,Discount or plan optimization
-1,44.0,0,3,0.75397825,High,Discount or plan optimization
+1,42.9,0,3,0.62244076,High,Discount or pricing optimization
+1,44.0,0,3,0.75397825,High,Discount or pricing optimization
 9,20.25,0,3,0.04817525,Low,Monitor
 3,34.25,2,3,0.49073267,Medium,Monitor
 9,58.5,5,2,0.19644137,Low,Monitor
@@ -3961,7 +3961,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 72,107.7,5,0,0.016274171,Low,Loyalty rewards & referrals
 32,19.3,0,1,0.0061504124,Low,Monitor
 72,20.05,0,1,0.0017196441,Low,Monitor
-1,69.95,0,3,0.7391515,High,Discount or plan optimization
+1,69.95,0,3,0.7391515,High,Discount or pricing optimization
 42,63.7,3,2,0.07138815,Low,Monitor
 25,24.75,0,3,0.12808862,Low,Monitor
 45,50.9,1,1,0.112810515,Low,Monitor
@@ -3975,7 +3975,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 28,105.7,4,0,0.49788386,Medium,Monitor
 8,85.2,1,2,0.890143,High,Monitor
 71,24.35,0,1,0.0025874353,Low,Monitor
-1,24.25,0,3,0.6713801,High,Discount or plan optimization
+1,24.25,0,3,0.6713801,High,Discount or pricing optimization
 72,25.1,0,1,0.001967755,Low,Monitor
 16,54.55,2,2,0.39108276,Low,Monitor
 66,96.6,4,0,0.04190267,Low,Loyalty rewards & referrals
@@ -3991,7 +3991,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 24,20.75,0,3,0.0040534367,Low,Monitor
 69,61.45,2,1,0.010872447,Low,Monitor
 42,54.5,2,1,0.15765287,Low,Monitor
-2,69.6,0,3,0.631093,High,Discount or plan optimization
+2,69.6,0,3,0.631093,High,Discount or pricing optimization
 39,99.75,3,0,0.5209693,Medium,Monitor
 45,109.75,5,0,0.15001398,Low,Loyalty rewards & referrals
 72,80.85,5,0,0.0022745696,Low,Loyalty rewards & referrals
@@ -4054,7 +4054,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 2,65.7,2,2,0.41627306,Medium,Feature engagement nudges
 54,63.35,2,1,0.013624071,Low,Monitor
 14,50.1,1,3,0.12693983,Low,Monitor
-1,70.5,0,3,0.8203088,High,Discount or plan optimization
+1,70.5,0,3,0.8203088,High,Discount or pricing optimization
 10,94.85,3,2,0.7408821,High,Monitor
 1,50.15,1,3,0.33948803,Low,Monitor
 1,19.75,0,3,0.49677756,Medium,Monitor
@@ -4073,7 +4073,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 22,67.5,4,2,0.07402215,Low,Monitor
 10,78.15,1,2,0.32572007,Low,Monitor
 29,26.1,0,3,0.025576929,Low,Monitor
-1,69.6,0,3,0.9024477,High,Discount or plan optimization
+1,69.6,0,3,0.9024477,High,Discount or pricing optimization
 49,84.35,5,0,0.25908706,Low,Loyalty rewards & referrals
 68,100.2,3,0,0.5058098,Medium,Monitor
 1,78.05,1,2,0.90771586,High,Monitor
@@ -4101,7 +4101,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 24,93.55,2,2,0.59346473,Medium,Feature engagement nudges
 72,94.45,3,0,0.014363577,Low,Loyalty rewards & referrals
 33,19.45,0,1,0.011416013,Low,Monitor
-2,25.05,0,3,0.64770097,High,Discount or plan optimization
+2,25.05,0,3,0.64770097,High,Discount or pricing optimization
 70,67.95,4,0,0.017484417,Low,Loyalty rewards & referrals
 22,65.25,3,2,0.1193155,Low,Monitor
 59,99.45,4,0,0.24693634,Low,Loyalty rewards & referrals
@@ -4153,7 +4153,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 39,25.2,0,1,0.012665564,Low,Monitor
 59,89.75,3,0,0.18620054,Low,Loyalty rewards & referrals
 26,75.0,4,2,0.045041032,Low,Monitor
-2,49.95,1,3,0.6303543,High,Discount or plan optimization
+2,49.95,1,3,0.6303543,High,Discount or pricing optimization
 72,65.7,6,0,0.0062172436,Low,Loyalty rewards & referrals
 65,67.05,3,0,0.037228942,Low,Loyalty rewards & referrals
 72,110.9,5,0,0.007041132,Low,Loyalty rewards & referrals
@@ -4172,7 +4172,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 21,45.65,0,3,0.12325414,Low,Monitor
 68,56.4,5,0,0.004641031,Low,Loyalty rewards & referrals
 12,73.3,0,3,0.41779643,Medium,Monitor
-2,24.35,0,3,0.8785567,High,Discount or plan optimization
+2,24.35,0,3,0.8785567,High,Discount or pricing optimization
 62,101.35,3,0,0.34433165,Low,Loyalty rewards & referrals
 29,98.65,3,2,0.7340538,High,Monitor
 1,33.6,2,3,0.5916021,Medium,Monitor
@@ -4218,13 +4218,13 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 3,70.3,0,3,0.49093,Medium,Monitor
 71,19.6,0,1,0.0027294452,Low,Monitor
 8,20.25,0,3,0.09728099,Low,Monitor
-3,75.85,0,3,0.71124893,High,Discount or plan optimization
+3,75.85,0,3,0.71124893,High,Discount or pricing optimization
 69,80.65,5,0,0.010253241,Low,Loyalty rewards & referrals
-1,68.5,0,3,0.88735926,High,Discount or plan optimization
+1,68.5,0,3,0.88735926,High,Discount or pricing optimization
 72,115.75,6,0,0.007458973,Low,Loyalty rewards & referrals
 11,73.5,1,2,0.4902868,Medium,Feature engagement nudges
 71,80.6,5,0,0.0037803813,Low,Loyalty rewards & referrals
-1,69.95,0,3,0.84027404,High,Discount or plan optimization
+1,69.95,0,3,0.84027404,High,Discount or pricing optimization
 33,59.55,5,0,0.011917217,Low,Loyalty rewards & referrals
 16,19.05,0,3,0.010934429,Low,Monitor
 56,95.65,4,0,0.2777187,Low,Loyalty rewards & referrals
@@ -4282,7 +4282,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 66,105.95,4,0,0.3688415,Low,Loyalty rewards & referrals
 3,91.85,2,2,0.6893788,High,Monitor
 54,20.1,0,1,0.01801057,Low,Monitor
-1,40.1,2,3,0.72072643,High,Discount or plan optimization
+1,40.1,2,3,0.72072643,High,Discount or pricing optimization
 64,110.3,5,0,0.06799005,Low,Loyalty rewards & referrals
 31,73.9,0,2,0.49295586,Medium,Feature engagement nudges
 14,89.8,2,2,0.8334042,High,Monitor
@@ -4333,7 +4333,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 5,45.4,3,2,0.5360041,Medium,Feature engagement nudges
 38,69.0,3,2,0.08114413,Low,Monitor
 5,48.65,1,3,0.3711597,Low,Monitor
-2,44.15,0,3,0.7955702,High,Discount or plan optimization
+2,44.15,0,3,0.7955702,High,Discount or pricing optimization
 52,59.85,2,1,0.026667062,Low,Monitor
 8,75.75,0,2,0.50692487,Medium,Feature engagement nudges
 68,80.65,4,0,0.072667435,Low,Loyalty rewards & referrals
@@ -4361,7 +4361,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 24,79.85,1,2,0.3579214,Low,Monitor
 36,54.1,2,2,0.075791284,Low,Monitor
 9,80.85,1,2,0.7437077,High,Monitor
-3,24.75,0,3,0.62688303,High,Discount or plan optimization
+3,24.75,0,3,0.62688303,High,Discount or pricing optimization
 21,80.9,5,2,0.06026709,Low,Monitor
 13,24.5,0,3,0.04316016,Low,Monitor
 1,20.15,0,3,0.4495296,Medium,Monitor
@@ -4373,7 +4373,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 67,20.85,0,1,0.012598704,Low,Monitor
 68,89.95,2,0,0.021713063,Low,Loyalty rewards & referrals
 49,90.85,2,0,0.5315948,Medium,Monitor
-4,48.75,0,3,0.61728764,High,Discount or plan optimization
+4,48.75,0,3,0.61728764,High,Discount or pricing optimization
 63,80.0,5,0,0.04219146,Low,Loyalty rewards & referrals
 2,79.7,2,2,0.7481485,High,Monitor
 21,20.35,0,3,0.007934931,Low,Monitor
@@ -4387,7 +4387,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 21,86.5,1,2,0.3229163,Low,Monitor
 19,59.55,2,2,0.28855392,Low,Monitor
 69,103.95,4,0,0.53152484,Medium,Monitor
-1,25.1,0,3,0.9180134,High,Discount or plan optimization
+1,25.1,0,3,0.9180134,High,Discount or pricing optimization
 72,103.95,5,0,0.027423525,Low,Loyalty rewards & referrals
 70,68.95,3,0,0.03599424,Low,Loyalty rewards & referrals
 66,103.1,5,0,0.2639915,Low,Loyalty rewards & referrals
@@ -4408,14 +4408,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 21,20.75,0,3,0.040531445,Low,Monitor
 66,66.1,3,0,0.018844213,Low,Loyalty rewards & referrals
 17,75.4,3,2,0.07277367,Low,Monitor
-1,70.45,0,3,0.78468215,High,Discount or plan optimization
+1,70.45,0,3,0.78468215,High,Discount or pricing optimization
 58,60.3,3,0,0.08244317,Low,Loyalty rewards & referrals
 8,21.05,0,3,0.22249962,Low,Monitor
 27,69.35,4,2,0.028003523,Low,Monitor
 34,88.85,2,2,0.18267412,Low,Monitor
 30,97.0,3,2,0.10350422,Low,Monitor
 33,66.4,3,2,0.103523955,Low,Monitor
-1,24.75,0,3,0.6891575,High,Discount or plan optimization
+1,24.75,0,3,0.6891575,High,Discount or pricing optimization
 14,69.2,3,2,0.11175516,Low,Monitor
 16,79.5,1,2,0.1056189,Low,Monitor
 49,100.65,4,0,0.05038414,Low,Loyalty rewards & referrals
@@ -4424,7 +4424,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 32,61.4,3,2,0.07590524,Low,Monitor
 18,69.8,0,3,0.3710466,Low,Monitor
 37,40.55,3,1,0.018192494,Low,Monitor
-4,75.65,0,3,0.71787524,High,Discount or plan optimization
+4,75.65,0,3,0.71787524,High,Discount or pricing optimization
 16,90.7,3,2,0.5816218,Medium,Feature engagement nudges
 17,80.5,1,2,0.2448177,Low,Monitor
 19,60.6,3,2,0.15596595,Low,Monitor
@@ -4454,7 +4454,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,78.2,2,2,0.4756563,Medium,Feature engagement nudges
 29,94.2,3,2,0.4737093,Medium,Feature engagement nudges
 16,88.45,2,2,0.6372443,High,Monitor
-1,69.85,0,3,0.8463301,High,Discount or plan optimization
+1,69.85,0,3,0.8463301,High,Discount or pricing optimization
 12,81.7,2,2,0.55538994,Medium,Feature engagement nudges
 31,50.05,3,2,0.058370523,Low,Monitor
 4,79.9,1,2,0.76867086,High,Monitor
@@ -4471,11 +4471,11 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 19,48.95,1,3,0.122473076,Low,Monitor
 3,54.2,1,3,0.4867764,Medium,Monitor
 59,24.45,0,1,0.021379257,Low,Monitor
-1,69.4,0,3,0.8793422,High,Discount or plan optimization
+1,69.4,0,3,0.8793422,High,Discount or pricing optimization
 42,40.15,2,1,0.12237896,Low,Monitor
-7,74.9,0,3,0.61229926,High,Discount or plan optimization
+7,74.9,0,3,0.61229926,High,Discount or pricing optimization
 67,25.6,0,1,0.0035718833,Low,Monitor
-1,70.35,0,3,0.8140127,High,Discount or plan optimization
+1,70.35,0,3,0.8140127,High,Discount or pricing optimization
 66,91.7,6,0,0.015031668,Low,Loyalty rewards & referrals
 61,89.2,2,0,0.043877773,Low,Loyalty rewards & referrals
 4,24.1,0,3,0.04536492,Low,Monitor
@@ -4486,7 +4486,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 54,24.05,0,1,0.022208538,Low,Monitor
 18,25.3,0,3,0.030148912,Low,Monitor
 3,84.3,2,2,0.5808881,Medium,Feature engagement nudges
-1,70.1,0,3,0.8481741,High,Discount or plan optimization
+1,70.1,0,3,0.8481741,High,Discount or pricing optimization
 72,89.75,6,0,0.005073481,Low,Loyalty rewards & referrals
 60,97.95,4,0,0.12760468,Low,Loyalty rewards & referrals
 11,20.0,0,3,0.03803027,Low,Monitor
@@ -4527,12 +4527,12 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,105.15,4,0,0.06849732,Low,Loyalty rewards & referrals
 1,49.0,1,3,0.44526467,Medium,Monitor
 30,100.05,3,2,0.77387553,High,Monitor
-1,69.35,0,3,0.8890007,High,Discount or plan optimization
+1,69.35,0,3,0.8890007,High,Discount or pricing optimization
 17,49.8,3,2,0.14688861,Low,Monitor
 3,85.8,2,2,0.8184569,High,Monitor
 67,79.7,4,0,0.23726258,Low,Loyalty rewards & referrals
 1,20.95,0,3,0.25633913,Low,Monitor
-1,50.55,0,3,0.74283,High,Discount or plan optimization
+1,50.55,0,3,0.74283,High,Discount or pricing optimization
 32,79.3,1,2,0.3433005,Low,Monitor
 41,19.5,0,1,0.008251973,Low,Monitor
 1,80.55,1,2,0.78191143,High,Monitor
@@ -4629,15 +4629,15 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 40,20.15,0,1,0.0055931197,Low,Monitor
 44,20.0,0,1,0.008451103,Low,Monitor
 71,71.0,4,0,0.026030065,Low,Loyalty rewards & referrals
-2,75.55,0,3,0.68577707,High,Discount or plan optimization
+2,75.55,0,3,0.68577707,High,Discount or pricing optimization
 26,93.6,2,2,0.55837244,Medium,Feature engagement nudges
-1,70.0,0,3,0.8463301,High,Discount or plan optimization
-1,24.4,0,3,0.6687226,High,Discount or plan optimization
+1,70.0,0,3,0.8463301,High,Discount or pricing optimization
+1,24.4,0,3,0.6687226,High,Discount or pricing optimization
 65,74.8,4,0,0.015889866,Low,Loyalty rewards & referrals
 3,65.25,2,2,0.24422753,Low,Monitor
 13,50.55,1,3,0.10299356,Low,Monitor
 33,104.4,4,0,0.44328797,Medium,Monitor
-1,70.7,0,3,0.80195546,High,Discount or plan optimization
+1,70.7,0,3,0.80195546,High,Discount or pricing optimization
 4,45.25,0,3,0.4451841,Medium,Monitor
 2,70.3,0,3,0.5205613,Medium,Monitor
 72,108.95,5,0,0.023255222,Low,Loyalty rewards & referrals
@@ -4654,8 +4654,8 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 2,19.5,0,3,0.05766493,Low,Monitor
 70,89.0,6,0,0.018494586,Low,Loyalty rewards & referrals
 22,20.15,0,3,0.06428957,Low,Monitor
-4,74.9,0,3,0.69663393,High,Discount or plan optimization
-2,74.9,0,3,0.68492305,High,Discount or plan optimization
+4,74.9,0,3,0.69663393,High,Discount or pricing optimization
+2,74.9,0,3,0.68492305,High,Discount or pricing optimization
 67,36.15,2,1,0.004533155,Low,Monitor
 25,19.2,0,3,0.013162365,Low,Monitor
 20,19.25,0,3,0.06057609,Low,Monitor
@@ -4737,7 +4737,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 56,59.5,2,1,0.017140578,Low,Monitor
 64,20.05,0,1,0.012728136,Low,Monitor
 34,100.45,3,2,0.2697475,Low,Monitor
-2,76.5,0,3,0.7052804,High,Discount or plan optimization
+2,76.5,0,3,0.7052804,High,Discount or pricing optimization
 35,20.6,0,1,0.009185835,Low,Monitor
 22,20.3,0,3,0.011539643,Low,Monitor
 5,49.2,1,3,0.57722145,Medium,Monitor
@@ -4755,7 +4755,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 72,25.0,0,1,0.0017889029,Low,Monitor
 34,69.15,0,2,0.4494651,Medium,Feature engagement nudges
 58,91.55,3,0,0.1471186,Low,Loyalty rewards & referrals
-2,45.15,0,3,0.67845666,High,Discount or plan optimization
+2,45.15,0,3,0.67845666,High,Discount or pricing optimization
 37,35.8,1,1,0.021402288,Low,Monitor
 71,113.15,6,0,0.00629996,Low,Loyalty rewards & referrals
 1,19.85,0,3,0.026632376,Low,Monitor
@@ -4780,7 +4780,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 72,103.65,4,0,0.28275332,Low,Loyalty rewards & referrals
 4,54.7,2,2,0.22446093,Low,Monitor
 59,54.15,1,1,0.028278092,Low,Monitor
-1,71.1,0,3,0.8019925,High,Discount or plan optimization
+1,71.1,0,3,0.8019925,High,Discount or pricing optimization
 31,84.85,1,2,0.57953084,Medium,Feature engagement nudges
 3,20.0,0,3,0.07828473,Low,Monitor
 65,106.25,4,0,0.1876363,Low,Loyalty rewards & referrals
@@ -4828,9 +4828,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 67,24.65,0,1,0.002740818,Low,Monitor
 65,104.25,4,0,0.44378307,Medium,Monitor
 25,78.35,5,0,0.10663239,Low,Loyalty rewards & referrals
-1,69.8,0,3,0.90228045,High,Discount or plan optimization
+1,69.8,0,3,0.90228045,High,Discount or pricing optimization
 67,109.7,5,0,0.07795023,Low,Loyalty rewards & referrals
-7,73.75,0,3,0.68222827,High,Discount or plan optimization
+7,73.75,0,3,0.68222827,High,Discount or pricing optimization
 43,33.45,2,1,0.27208662,Low,Monitor
 24,94.6,3,2,0.5892698,Medium,Feature engagement nudges
 9,54.55,1,3,0.41064408,Medium,Monitor
@@ -4874,7 +4874,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 50,20.55,0,1,0.007551278,Low,Monitor
 28,76.55,1,2,0.19621505,Low,Monitor
 66,62.5,6,0,0.005985502,Low,Loyalty rewards & referrals
-8,29.4,1,3,0.656757,High,Discount or plan optimization
+8,29.4,1,3,0.656757,High,Discount or pricing optimization
 41,94.9,3,0,0.17641895,Low,Loyalty rewards & referrals
 72,111.65,5,0,0.008506974,Low,Loyalty rewards & referrals
 7,19.9,0,3,0.06035108,Low,Monitor
@@ -4884,12 +4884,12 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 53,92.55,3,0,0.3674312,Low,Loyalty rewards & referrals
 4,65.6,2,2,0.23897742,Low,Monitor
 20,84.35,1,2,0.44396037,Medium,Feature engagement nudges
-2,44.65,0,3,0.60289675,High,Discount or plan optimization
+2,44.65,0,3,0.60289675,High,Discount or pricing optimization
 57,71.1,3,0,0.07008828,Low,Loyalty rewards & referrals
 44,85.15,3,0,0.6161368,High,Monitor
 24,49.7,1,3,0.15052192,Low,Monitor
 15,30.2,1,3,0.23771994,Low,Monitor
-3,25.25,0,3,0.6058581,High,Discount or plan optimization
+3,25.25,0,3,0.6058581,High,Discount or pricing optimization
 4,84.05,2,2,0.7972683,High,Monitor
 37,85.7,1,2,0.50256413,Medium,Feature engagement nudges
 1,74.7,1,2,0.79849917,High,Monitor
@@ -4915,11 +4915,11 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 39,99.95,3,0,0.36738032,Low,Loyalty rewards & referrals
 61,59.8,2,1,0.08765537,Low,Monitor
 52,49.75,1,1,0.07384187,Low,Monitor
-1,35.75,1,3,0.72072643,High,Discount or plan optimization
+1,35.75,1,3,0.72072643,High,Discount or pricing optimization
 64,108.5,5,0,0.22163336,Low,Loyalty rewards & referrals
 62,60.15,3,0,0.021944886,Low,Loyalty rewards & referrals
 30,19.05,0,3,0.0041257883,Low,Monitor
-4,46.0,0,3,0.6866703,High,Discount or plan optimization
+4,46.0,0,3,0.6866703,High,Discount or pricing optimization
 63,84.0,6,0,0.06318656,Low,Loyalty rewards & referrals
 1,44.55,0,3,0.42848507,Medium,Monitor
 15,103.45,4,2,0.6187185,High,Monitor
@@ -4946,7 +4946,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 2,100.2,4,2,0.6851584,High,Monitor
 29,19.4,0,3,0.008569488,Low,Monitor
 1,90.85,2,2,0.84217644,High,Monitor
-1,69.4,0,3,0.8497927,High,Discount or plan optimization
+1,69.4,0,3,0.8497927,High,Discount or pricing optimization
 8,94.45,3,2,0.8602061,High,Monitor
 13,20.4,0,3,0.042307228,Low,Monitor
 59,94.75,3,0,0.20152467,Low,Loyalty rewards & referrals
@@ -4988,7 +4988,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,96.05,3,2,0.5779884,Medium,Feature engagement nudges
 7,75.1,0,3,0.57800406,Medium,Monitor
 47,74.05,4,0,0.013351718,Low,Loyalty rewards & referrals
-2,44.7,0,3,0.7985639,High,Discount or plan optimization
+2,44.7,0,3,0.7985639,High,Discount or pricing optimization
 62,110.75,5,0,0.10786165,Low,Loyalty rewards & referrals
 16,19.7,0,3,0.014122866,Low,Monitor
 6,49.5,1,3,0.23165455,Low,Monitor
@@ -5014,7 +5014,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 41,19.85,0,1,0.005314647,Low,Monitor
 23,81.85,1,2,0.046311967,Low,Monitor
 71,109.3,6,0,0.102616556,Low,Loyalty rewards & referrals
-1,70.3,0,3,0.81382126,High,Discount or plan optimization
+1,70.3,0,3,0.81382126,High,Discount or pricing optimization
 72,25.4,0,1,0.0018890711,Low,Monitor
 6,69.8,0,3,0.4529608,Medium,Monitor
 23,20.0,0,3,0.009349735,Low,Monitor
@@ -5055,12 +5055,12 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 55,76.25,4,0,0.07872609,Low,Loyalty rewards & referrals
 39,55.9,4,0,0.31972024,Low,Loyalty rewards & referrals
 21,82.35,1,2,0.37776247,Low,Monitor
-2,40.4,3,3,0.6208156,High,Discount or plan optimization
+2,40.4,3,3,0.6208156,High,Discount or pricing optimization
 33,24.9,0,1,0.064068034,Low,Monitor
 44,54.3,4,0,0.029287942,Low,Loyalty rewards & referrals
 30,66.3,3,2,0.074593425,Low,Monitor
 71,20.9,0,1,0.0022983218,Low,Monitor
-4,75.35,0,3,0.74487686,High,Discount or plan optimization
+4,75.35,0,3,0.74487686,High,Discount or pricing optimization
 35,85.15,2,2,0.5766358,Medium,Feature engagement nudges
 1,75.35,1,2,0.75686157,High,Monitor
 23,104.45,4,2,0.5873188,Medium,Feature engagement nudges
@@ -5089,7 +5089,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 55,45.05,0,1,0.041384682,Low,Monitor
 71,86.85,6,0,0.005012562,Low,Loyalty rewards & referrals
 35,96.75,4,0,0.17904736,Low,Loyalty rewards & referrals
-3,77.0,0,3,0.7622192,High,Discount or plan optimization
+3,77.0,0,3,0.7622192,High,Discount or pricing optimization
 11,20.1,0,3,0.18068814,Low,Monitor
 1,75.3,1,2,0.85693336,High,Monitor
 17,106.65,5,2,0.19068679,Low,Monitor
@@ -5107,7 +5107,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,113.65,6,0,0.007884935,Low,Loyalty rewards & referrals
 50,83.4,2,0,0.6206541,High,Monitor
 46,65.65,4,0,0.014745264,Low,Loyalty rewards & referrals
-1,70.4,0,3,0.8140127,High,Discount or plan optimization
+1,70.4,0,3,0.8140127,High,Discount or pricing optimization
 66,61.35,5,0,0.0062103877,Low,Loyalty rewards & referrals
 42,85.9,2,2,0.25938988,Low,Monitor
 5,75.65,1,2,0.4541015,Medium,Feature engagement nudges
@@ -5156,7 +5156,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 8,19.45,0,3,0.11642434,Low,Monitor
 19,34.95,2,3,0.09275677,Low,Monitor
 7,53.65,1,3,0.33365428,Low,Monitor
-1,69.65,0,3,0.904535,High,Discount or plan optimization
+1,69.65,0,3,0.904535,High,Discount or pricing optimization
 61,104.0,4,0,0.29693154,Low,Loyalty rewards & referrals
 57,70.35,4,0,0.009016644,Low,Loyalty rewards & referrals
 9,80.8,1,2,0.56772965,Medium,Feature engagement nudges
@@ -5177,7 +5177,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 34,79.6,1,2,0.41369036,Medium,Feature engagement nudges
 68,84.7,2,0,0.01494286,Low,Loyalty rewards & referrals
 50,70.8,4,0,0.039436318,Low,Loyalty rewards & referrals
-1,36.45,1,3,0.91951245,High,Discount or plan optimization
+1,36.45,1,3,0.91951245,High,Discount or pricing optimization
 41,104.4,4,0,0.5883086,Medium,Monitor
 30,101.5,3,2,0.42666188,Medium,Feature engagement nudges
 1,54.3,1,3,0.55375195,Medium,Monitor
@@ -5274,7 +5274,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 72,66.75,3,0,0.007060545,Low,Loyalty rewards & referrals
 3,95.2,2,2,0.8666191,High,Monitor
 19,48.8,1,3,0.12931554,Low,Monitor
-5,45.7,2,3,0.66878223,High,Discount or plan optimization
+5,45.7,2,3,0.66878223,High,Discount or pricing optimization
 71,80.7,5,0,0.0045468626,Low,Loyalty rewards & referrals
 8,74.5,1,2,0.5220275,Medium,Feature engagement nudges
 1,20.55,0,3,0.14494854,Low,Monitor
@@ -5305,7 +5305,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,51.25,1,3,0.5368563,Medium,Monitor
 56,89.7,2,0,0.052577764,Low,Loyalty rewards & referrals
 70,64.55,6,0,0.021053368,Low,Loyalty rewards & referrals
-1,45.6,0,3,0.7421829,High,Discount or plan optimization
+1,45.6,0,3,0.7421829,High,Discount or pricing optimization
 49,93.65,3,0,0.14176461,Low,Loyalty rewards & referrals
 6,49.65,1,3,0.3357607,Low,Monitor
 32,73.6,5,0,0.018037615,Low,Loyalty rewards & referrals
@@ -5331,7 +5331,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 37,45.4,3,2,0.02839068,Low,Monitor
 30,85.45,1,2,0.5241656,Medium,Feature engagement nudges
 38,84.1,5,0,0.16293879,Low,Loyalty rewards & referrals
-1,74.45,0,3,0.84416705,High,Discount or plan optimization
+1,74.45,0,3,0.84416705,High,Discount or pricing optimization
 37,64.75,2,2,0.39483595,Low,Monitor
 52,66.25,6,0,0.01630579,Low,Loyalty rewards & referrals
 71,76.9,5,0,0.0070116427,Low,Loyalty rewards & referrals
@@ -5383,7 +5383,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 12,99.45,3,2,0.8592404,High,Monitor
 6,49.25,3,2,0.10042779,Low,Monitor
 63,39.35,3,1,0.013416125,Low,Monitor
-1,70.6,0,3,0.7985349,High,Discount or plan optimization
+1,70.6,0,3,0.7985349,High,Discount or pricing optimization
 48,105.1,4,0,0.31864744,Low,Loyalty rewards & referrals
 5,81.0,1,2,0.7326107,High,Monitor
 35,20.1,0,1,0.012431926,Low,Monitor
@@ -5401,7 +5401,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 51,24.95,0,1,0.0063708136,Low,Monitor
 26,89.15,2,2,0.52635175,Medium,Feature engagement nudges
 64,99.0,4,0,0.026482457,Low,Loyalty rewards & referrals
-1,24.8,0,3,0.9047753,High,Discount or plan optimization
+1,24.8,0,3,0.9047753,High,Discount or pricing optimization
 61,85.55,2,0,0.046068266,Low,Loyalty rewards & referrals
 15,94.0,3,2,0.5703227,Medium,Feature engagement nudges
 64,105.65,4,0,0.42841005,Medium,Monitor
@@ -5444,7 +5444,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,95.65,3,0,0.020301575,Low,Loyalty rewards & referrals
 37,75.1,4,0,0.075922064,Low,Loyalty rewards & referrals
 60,61.35,3,0,0.004328932,Low,Loyalty rewards & referrals
-1,69.55,0,3,0.93422157,High,Discount or plan optimization
+1,69.55,0,3,0.93422157,High,Discount or pricing optimization
 6,19.7,0,3,0.10708054,Low,Monitor
 13,31.05,1,3,0.26900613,Low,Monitor
 11,51.0,1,3,0.14005642,Low,Monitor
@@ -5471,7 +5471,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 52,106.3,6,0,0.299847,Low,Loyalty rewards & referrals
 9,69.05,0,3,0.3919029,Low,Monitor
 1,45.4,0,3,0.5670557,Medium,Monitor
-1,73.65,0,3,0.8055462,High,Discount or plan optimization
+1,73.65,0,3,0.8055462,High,Discount or pricing optimization
 33,73.9,4,2,0.20048313,Low,Monitor
 55,77.75,1,1,0.32725787,Low,Monitor
 69,99.35,3,0,0.086314805,Low,Loyalty rewards & referrals
@@ -5488,7 +5488,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 11,73.85,1,2,0.5454983,Medium,Feature engagement nudges
 43,24.25,0,1,0.013807994,Low,Monitor
 49,51.8,3,0,0.12919082,Low,Loyalty rewards & referrals
-1,46.0,0,3,0.8417091,High,Discount or plan optimization
+1,46.0,0,3,0.8417091,High,Discount or pricing optimization
 15,79.4,1,2,0.60514176,High,Monitor
 60,60.5,3,0,0.005840719,Low,Loyalty rewards & referrals
 17,25.1,0,3,0.17357069,Low,Monitor
@@ -5512,7 +5512,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,55.7,2,2,0.5619482,Medium,Feature engagement nudges
 55,84.25,2,0,0.057772674,Low,Loyalty rewards & referrals
 59,64.65,3,0,0.06917311,Low,Loyalty rewards & referrals
-1,70.15,0,3,0.79547614,High,Discount or plan optimization
+1,70.15,0,3,0.79547614,High,Discount or pricing optimization
 7,69.2,0,3,0.35107568,Low,Monitor
 45,54.65,2,1,0.02092978,Low,Monitor
 54,24.75,0,1,0.056644205,Low,Monitor
@@ -5563,7 +5563,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 37,95.15,3,2,0.35612443,Low,Monitor
 61,79.8,4,0,0.07648856,Low,Loyalty rewards & referrals
 70,74.8,4,0,0.040156297,Low,Loyalty rewards & referrals
-1,69.85,0,3,0.8824017,High,Discount or plan optimization
+1,69.85,0,3,0.8824017,High,Discount or pricing optimization
 41,20.45,0,1,0.027481489,Low,Monitor
 70,78.35,5,0,0.12859425,Low,Loyalty rewards & referrals
 1,53.55,1,3,0.5344784,Medium,Monitor
@@ -5600,7 +5600,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 40,55.8,4,0,0.40299168,Medium,Monitor
 13,54.15,2,2,0.10087266,Low,Monitor
 29,80.15,1,2,0.2080881,Low,Monitor
-3,75.5,0,3,0.6463433,High,Discount or plan optimization
+3,75.5,0,3,0.6463433,High,Discount or pricing optimization
 58,100.4,3,0,0.39010292,Low,Loyalty rewards & referrals
 45,62.55,3,0,0.058793772,Low,Loyalty rewards & referrals
 72,70.45,4,0,0.0039186077,Low,Loyalty rewards & referrals
@@ -5619,7 +5619,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 11,64.05,3,2,0.17900899,Low,Monitor
 7,74.85,0,3,0.5370287,Medium,Monitor
 13,96.65,3,2,0.61569625,High,Monitor
-1,20.05,0,3,0.69660056,High,Discount or plan optimization
+1,20.05,0,3,0.69660056,High,Discount or pricing optimization
 39,103.45,4,0,0.42247728,Medium,Monitor
 3,25.0,0,3,0.53209347,Medium,Monitor
 58,20.3,0,1,0.030149497,Low,Monitor
@@ -5652,7 +5652,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 63,71.9,4,0,0.00957951,Low,Loyalty rewards & referrals
 44,77.55,3,0,0.06377532,Low,Loyalty rewards & referrals
 4,19.85,0,3,0.25661176,Low,Monitor
-1,70.25,0,3,0.81382126,High,Discount or plan optimization
+1,70.25,0,3,0.81382126,High,Discount or pricing optimization
 37,95.25,2,2,0.4673365,Medium,Feature engagement nudges
 10,84.6,2,2,0.73078305,High,Monitor
 34,25.05,0,1,0.10151981,Low,Monitor
@@ -5670,9 +5670,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 40,80.8,2,2,0.20680435,Low,Monitor
 1,60.0,3,2,0.68631923,High,Monitor
 8,86.55,1,2,0.701491,High,Monitor
-1,20.85,0,3,0.8380295,High,Discount or plan optimization
+1,20.85,0,3,0.8380295,High,Discount or pricing optimization
 34,64.2,3,2,0.04710872,Low,Monitor
-1,35.0,1,3,0.7366617,High,Discount or plan optimization
+1,35.0,1,3,0.7366617,High,Discount or pricing optimization
 39,50.75,3,2,0.297944,Low,Monitor
 58,105.5,5,0,0.6008243,High,Monitor
 45,19.2,0,1,0.0049385335,Low,Monitor
@@ -5714,7 +5714,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 27,52.85,2,2,0.0066658454,Low,Monitor
 27,104.3,4,2,0.59490544,Medium,Feature engagement nudges
 58,80.65,1,1,0.12839945,Low,Monitor
-1,71.35,0,3,0.764243,High,Discount or plan optimization
+1,71.35,0,3,0.764243,High,Discount or pricing optimization
 18,24.65,0,3,0.029855935,Low,Monitor
 47,21.3,0,1,0.019271422,Low,Monitor
 70,110.2,5,0,0.10039342,Low,Loyalty rewards & referrals
@@ -5749,7 +5749,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 53,19.85,0,1,0.032956492,Low,Monitor
 28,25.7,0,3,0.22895652,Low,Monitor
 22,20.3,0,3,0.0072177453,Low,Monitor
-1,70.15,0,3,0.79547614,High,Discount or plan optimization
+1,70.15,0,3,0.79547614,High,Discount or pricing optimization
 16,91.55,3,2,0.5992615,Medium,Feature engagement nudges
 48,39.4,3,1,0.017160159,Low,Monitor
 30,105.7,5,0,0.41005114,Medium,Monitor
@@ -5772,7 +5772,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 39,95.55,4,0,0.4721432,Medium,Monitor
 53,20.2,0,1,0.09794877,Low,Monitor
 27,89.2,3,2,0.42012402,Medium,Feature engagement nudges
-1,69.65,0,3,0.91735053,High,Discount or plan optimization
+1,69.65,0,3,0.91735053,High,Discount or pricing optimization
 1,89.3,2,2,0.84447795,High,Monitor
 18,74.8,1,2,0.51886064,Medium,Feature engagement nudges
 46,20.2,0,1,0.0044862437,Low,Monitor
@@ -5802,7 +5802,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 6,85.95,2,2,0.6151138,High,Monitor
 17,85.45,1,2,0.7344538,High,Monitor
 61,80.9,4,0,0.005978984,Low,Loyalty rewards & referrals
-1,71.0,0,3,0.79111487,High,Discount or plan optimization
+1,71.0,0,3,0.79111487,High,Discount or pricing optimization
 48,111.8,6,0,0.17358609,Low,Loyalty rewards & referrals
 16,20.6,0,3,0.09246526,Low,Monitor
 9,85.05,1,2,0.76348424,High,Monitor
@@ -5815,7 +5815,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 35,70.55,0,2,0.60392946,High,Monitor
 22,20.05,0,3,0.039743554,Low,Monitor
 66,79.85,4,0,0.032434724,Low,Loyalty rewards & referrals
-1,70.3,0,3,0.7988352,High,Discount or plan optimization
+1,70.3,0,3,0.7988352,High,Discount or pricing optimization
 1,79.35,1,2,0.8981253,High,Monitor
 34,90.05,2,2,0.14064686,Low,Monitor
 72,24.45,0,1,0.002189499,Low,Monitor
@@ -5835,8 +5835,8 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 13,78.75,4,2,0.14628612,Low,Monitor
 35,81.6,1,2,0.08621076,Low,Monitor
 2,70.4,0,3,0.53472954,Medium,Monitor
-3,75.8,0,3,0.6990215,High,Discount or plan optimization
-3,76.1,0,3,0.71124893,High,Discount or plan optimization
+3,75.8,0,3,0.6990215,High,Discount or pricing optimization
+3,76.1,0,3,0.71124893,High,Discount or pricing optimization
 62,94.0,2,0,0.070364915,Low,Loyalty rewards & referrals
 72,103.95,5,0,0.07971043,Low,Loyalty rewards & referrals
 63,19.95,0,1,0.006325058,Low,Monitor
@@ -5862,7 +5862,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 44,94.4,3,0,0.22431712,Low,Loyalty rewards & referrals
 5,25.9,0,3,0.2540268,Low,Monitor
 24,55.65,1,3,0.0696276,Low,Monitor
-1,69.65,0,3,0.9024477,High,Discount or plan optimization
+1,69.65,0,3,0.9024477,High,Discount or pricing optimization
 18,75.4,1,2,0.34920627,Low,Monitor
 10,100.6,3,2,0.87264526,High,Monitor
 65,71.0,4,0,0.009706684,Low,Loyalty rewards & referrals
@@ -5870,7 +5870,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 53,106.95,4,0,0.24096178,Low,Loyalty rewards & referrals
 3,21.2,0,3,0.044989135,Low,Monitor
 33,61.05,3,2,0.0073657557,Low,Monitor
-3,29.6,1,3,0.6878544,High,Discount or plan optimization
+3,29.6,1,3,0.6878544,High,Discount or pricing optimization
 34,79.95,5,0,0.07670312,Low,Loyalty rewards & referrals
 14,19.7,0,3,0.009449385,Low,Monitor
 13,20.3,0,3,0.052397855,Low,Monitor
@@ -5940,7 +5940,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 33,24.5,0,1,0.04384358,Low,Monitor
 70,84.6,3,0,0.013815184,Low,Loyalty rewards & referrals
 68,44.95,3,1,0.13403821,Low,Monitor
-1,24.7,0,3,0.6043576,High,Discount or plan optimization
+1,24.7,0,3,0.6043576,High,Discount or pricing optimization
 37,100.3,3,2,0.28843233,Low,Monitor
 4,25.45,0,3,0.08718815,Low,Monitor
 1,50.7,1,3,0.5648496,Medium,Monitor
@@ -5957,7 +5957,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 49,61.75,3,0,0.10997003,Low,Loyalty rewards & referrals
 36,63.7,3,2,0.029623479,Low,Monitor
 42,99.45,4,0,0.7347196,High,Monitor
-4,25.2,0,3,0.6664172,High,Discount or plan optimization
+4,25.2,0,3,0.6664172,High,Discount or pricing optimization
 12,74.05,3,2,0.28698608,Low,Monitor
 31,87.6,3,2,0.39252773,Low,Monitor
 5,89.15,2,2,0.6577016,High,Monitor
@@ -6030,7 +6030,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 63,109.4,5,0,0.39405835,Low,Loyalty rewards & referrals
 70,114.2,6,0,0.032091975,Low,Loyalty rewards & referrals
 27,36.5,1,3,0.541971,Medium,Monitor
-1,70.75,0,3,0.80195546,High,Discount or plan optimization
+1,70.75,0,3,0.80195546,High,Discount or pricing optimization
 5,19.95,0,3,0.16643104,Low,Monitor
 37,19.6,0,1,0.024209514,Low,Monitor
 3,40.15,2,3,0.51844716,Medium,Monitor
@@ -6064,7 +6064,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 72,105.55,4,0,0.047741443,Low,Loyalty rewards & referrals
 13,18.8,0,3,0.018162444,Low,Monitor
 64,24.9,0,1,0.013415632,Low,Monitor
-1,23.45,0,3,0.6823737,High,Discount or plan optimization
+1,23.45,0,3,0.6823737,High,Discount or pricing optimization
 10,64.9,3,2,0.13594864,Low,Monitor
 65,61.35,3,0,0.014840304,Low,Loyalty rewards & referrals
 62,113.95,6,0,0.024515111,Low,Loyalty rewards & referrals
@@ -6078,7 +6078,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 3,50.65,0,3,0.47842664,Medium,Monitor
 61,69.9,3,0,0.0049269083,Low,Loyalty rewards & referrals
 26,39.95,2,3,0.06371243,Low,Monitor
-1,55.4,1,3,0.6977182,High,Discount or plan optimization
+1,55.4,1,3,0.6977182,High,Discount or pricing optimization
 1,90.6,2,2,0.8976518,High,Monitor
 68,103.25,5,0,0.10953478,Low,Loyalty rewards & referrals
 2,86.85,1,2,0.8553765,High,Monitor
@@ -6086,7 +6086,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 71,47.05,3,1,0.18371113,Low,Monitor
 57,20.55,0,1,0.020435516,Low,Monitor
 4,19.65,0,3,0.11242027,Low,Monitor
-1,70.2,0,3,0.8057183,High,Discount or plan optimization
+1,70.2,0,3,0.8057183,High,Discount or pricing optimization
 72,81.0,5,0,0.0023319088,Low,Loyalty rewards & referrals
 21,75.9,3,2,0.08175388,Low,Monitor
 71,24.7,0,1,0.002347889,Low,Monitor
@@ -6185,7 +6185,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 18,74.7,1,2,0.3912842,Low,Monitor
 13,104.15,4,2,0.28118595,Low,Monitor
 68,83.65,2,0,0.111759104,Low,Loyalty rewards & referrals
-4,72.2,0,3,0.6229278,High,Discount or plan optimization
+4,72.2,0,3,0.6229278,High,Discount or pricing optimization
 69,110.05,5,0,0.19487485,Low,Loyalty rewards & referrals
 17,51.5,1,3,0.1762782,Low,Monitor
 25,25.5,0,3,0.030043112,Low,Monitor
@@ -6209,7 +6209,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 58,71.6,4,0,0.012700835,Low,Loyalty rewards & referrals
 62,81.45,2,0,0.029808907,Low,Loyalty rewards & referrals
 70,58.4,5,0,0.023729995,Low,Loyalty rewards & referrals
-1,25.7,0,3,0.8330551,High,Discount or plan optimization
+1,25.7,0,3,0.8330551,High,Discount or pricing optimization
 10,53.7,5,2,0.032602195,Low,Monitor
 26,19.6,0,3,0.01049169,Low,Monitor
 66,89.4,2,0,0.20674698,Low,Loyalty rewards & referrals
@@ -6217,7 +6217,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 51,84.2,2,0,0.10478965,Low,Loyalty rewards & referrals
 72,106.1,5,0,0.037774835,Low,Loyalty rewards & referrals
 65,25.75,0,1,0.0030818046,Low,Monitor
-2,46.05,0,3,0.64659077,High,Discount or plan optimization
+2,46.05,0,3,0.64659077,High,Discount or pricing optimization
 70,64.95,3,0,0.046729576,Low,Loyalty rewards & referrals
 72,85.45,5,0,0.002960701,Low,Loyalty rewards & referrals
 1,20.05,0,3,0.42235053,Medium,Monitor
@@ -6227,11 +6227,11 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 58,25.3,0,1,0.0200808,Low,Monitor
 22,40.05,2,3,0.4628448,Medium,Monitor
 33,100.6,3,2,0.35934702,Low,Monitor
-1,69.95,0,3,0.8463301,High,Discount or plan optimization
+1,69.95,0,3,0.8463301,High,Discount or pricing optimization
 54,74.0,0,1,0.14720379,Low,Monitor
 72,99.4,3,0,0.048854012,Low,Loyalty rewards & referrals
 1,93.3,2,2,0.89287555,High,Monitor
-3,49.15,1,3,0.633288,High,Discount or plan optimization
+3,49.15,1,3,0.633288,High,Discount or pricing optimization
 72,107.45,5,0,0.019992845,Low,Loyalty rewards & referrals
 72,83.6,5,0,0.003450779,Low,Loyalty rewards & referrals
 54,99.05,3,0,0.6059301,High,Monitor
@@ -6257,13 +6257,13 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 44,100.1,4,0,0.08932289,Low,Loyalty rewards & referrals
 2,45.25,0,3,0.54201776,Medium,Monitor
 33,83.85,2,2,0.45441183,Medium,Feature engagement nudges
-1,70.1,0,3,0.8481741,High,Discount or plan optimization
+1,70.1,0,3,0.8481741,High,Discount or pricing optimization
 22,20.85,0,3,0.03947143,Low,Monitor
 35,33.45,2,1,0.19483064,Low,Monitor
 29,20.2,0,3,0.0038607551,Low,Monitor
 27,85.9,2,2,0.06485339,Low,Monitor
 54,61.0,3,0,0.11684141,Low,Loyalty rewards & referrals
-2,70.65,0,3,0.60407805,High,Discount or plan optimization
+2,70.65,0,3,0.60407805,High,Discount or pricing optimization
 57,86.9,1,0,0.06556651,Low,Loyalty rewards & referrals
 62,69.4,4,0,0.0058534364,Low,Loyalty rewards & referrals
 15,20.35,0,3,0.032477427,Low,Monitor
@@ -6292,7 +6292,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 52,80.95,4,0,0.009752945,Low,Loyalty rewards & referrals
 67,24.9,0,1,0.001863291,Low,Monitor
 67,54.9,1,1,0.12351689,Low,Monitor
-5,75.55,0,3,0.6279075,High,Discount or plan optimization
+5,75.55,0,3,0.6279075,High,Discount or pricing optimization
 71,109.25,5,0,0.1758769,Low,Loyalty rewards & referrals
 9,77.65,1,2,0.47177482,Medium,Feature engagement nudges
 26,95.0,3,2,0.60382235,High,Monitor
@@ -6336,7 +6336,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 38,20.1,0,1,0.010407847,Low,Monitor
 38,74.95,0,2,0.47088838,Medium,Feature engagement nudges
 2,56.55,1,3,0.51652795,Medium,Monitor
-1,49.25,1,3,0.64109826,High,Discount or plan optimization
+1,49.25,1,3,0.64109826,High,Discount or pricing optimization
 15,68.6,0,3,0.41081753,Medium,Monitor
 26,69.05,0,3,0.16978954,Low,Monitor
 35,19.7,0,1,0.0084711695,Low,Monitor
@@ -6352,7 +6352,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 55,79.4,2,0,0.32861805,Low,Loyalty rewards & referrals
 1,20.3,0,3,0.41431427,Medium,Monitor
 7,62.8,3,2,0.18191428,Low,Monitor
-2,74.9,0,3,0.6616642,High,Discount or plan optimization
+2,74.9,0,3,0.6616642,High,Discount or pricing optimization
 9,74.85,1,2,0.5432649,Medium,Feature engagement nudges
 27,25.85,0,3,0.023240102,Low,Monitor
 7,101.95,3,2,0.8266699,High,Monitor
@@ -6428,7 +6428,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 52,50.2,4,0,0.0119215585,Low,Loyalty rewards & referrals
 70,79.6,5,0,0.011980527,Low,Loyalty rewards & referrals
 19,24.9,0,3,0.013657381,Low,Monitor
-1,74.4,0,3,0.77535796,High,Discount or plan optimization
+1,74.4,0,3,0.77535796,High,Discount or pricing optimization
 35,106.9,5,0,0.17090881,Low,Loyalty rewards & referrals
 32,101.35,3,2,0.30755988,Low,Monitor
 17,55.35,2,2,0.2722747,Low,Monitor
@@ -6469,23 +6469,23 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 53,64.15,3,0,0.035870988,Low,Loyalty rewards & referrals
 72,109.55,5,0,0.02895103,Low,Loyalty rewards & referrals
 60,110.8,5,0,0.034200825,Low,Loyalty rewards & referrals
-1,55.0,1,3,0.71413225,High,Discount or plan optimization
+1,55.0,1,3,0.71413225,High,Discount or pricing optimization
 13,53.45,2,2,0.11713153,Low,Monitor
-5,69.95,0,3,0.6209455,High,Discount or plan optimization
+5,69.95,0,3,0.6209455,High,Discount or pricing optimization
 1,101.45,3,2,0.84475803,High,Monitor
 13,97.0,3,2,0.4789701,Medium,Feature engagement nudges
 37,90.6,6,0,0.043690555,Low,Loyalty rewards & referrals
 64,73.55,1,1,0.068584375,Low,Monitor
 5,67.95,3,2,0.38424894,Low,Monitor
 61,94.35,3,0,0.0637308,Low,Loyalty rewards & referrals
-1,69.5,0,3,0.9061456,High,Discount or plan optimization
+1,69.5,0,3,0.9061456,High,Discount or pricing optimization
 1,18.85,0,3,0.1007951,Low,Monitor
 26,19.4,0,3,0.016616717,Low,Monitor
-1,69.2,0,3,0.9061456,High,Discount or plan optimization
+1,69.2,0,3,0.9061456,High,Discount or pricing optimization
 24,19.75,0,3,0.005938848,Low,Monitor
 17,54.6,4,2,0.1789757,Low,Monitor
 26,29.8,1,3,0.11827703,Low,Monitor
-1,69.65,0,3,0.8877294,High,Discount or plan optimization
+1,69.65,0,3,0.8877294,High,Discount or pricing optimization
 40,101.85,3,0,0.6722385,High,Monitor
 52,103.05,4,0,0.4960335,Medium,Monitor
 1,82.3,2,2,0.7521108,High,Monitor
@@ -6499,7 +6499,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 13,84.6,1,2,0.75512207,High,Monitor
 58,93.4,3,0,0.22390974,Low,Loyalty rewards & referrals
 42,94.2,2,2,0.49774417,Medium,Feature engagement nudges
-1,25.05,0,3,0.9106607,High,Discount or plan optimization
+1,25.05,0,3,0.9106607,High,Discount or pricing optimization
 46,99.65,4,0,0.0577291,Low,Loyalty rewards & referrals
 63,50.65,1,1,0.014020188,Low,Monitor
 11,60.9,3,2,0.19749394,Low,Monitor
@@ -6508,7 +6508,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 29,25.1,0,3,0.35670328,Low,Monitor
 1,48.95,1,3,0.475183,Medium,Monitor
 6,54.85,1,3,0.2825237,Low,Monitor
-1,45.3,0,3,0.738153,High,Discount or plan optimization
+1,45.3,0,3,0.738153,High,Discount or pricing optimization
 63,91.35,2,0,0.116234206,Low,Loyalty rewards & referrals
 2,85.85,2,2,0.7320358,High,Monitor
 18,25.1,0,3,0.011636475,Low,Monitor
@@ -6519,7 +6519,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 49,100.6,3,0,0.19351187,Low,Loyalty rewards & referrals
 6,55.3,2,2,0.18014146,Low,Monitor
 70,20.35,0,1,0.0016024002,Low,Monitor
-2,74.85,0,3,0.69506615,High,Discount or plan optimization
+2,74.85,0,3,0.69506615,High,Discount or pricing optimization
 63,36.1,2,1,0.040577322,Low,Monitor
 25,65.8,3,2,0.07880276,Low,Monitor
 18,20.35,0,3,0.03718529,Low,Monitor
@@ -6539,12 +6539,12 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 24,51.15,1,3,0.13473144,Low,Monitor
 68,41.95,3,1,0.056450784,Low,Monitor
 31,54.35,2,2,0.05479022,Low,Monitor
-1,56.25,1,3,0.7272063,High,Discount or plan optimization
+1,56.25,1,3,0.7272063,High,Discount or pricing optimization
 21,106.1,4,2,0.7877503,High,Monitor
 63,96.0,3,0,0.26474354,Low,Loyalty rewards & referrals
 2,79.75,1,2,0.8121428,High,Monitor
 61,61.45,5,0,0.005805589,Low,Loyalty rewards & referrals
-1,68.65,0,3,0.9059163,High,Discount or plan optimization
+1,68.65,0,3,0.9059163,High,Discount or pricing optimization
 18,19.65,0,3,0.019797707,Low,Monitor
 6,19.0,0,3,0.004676959,Low,Monitor
 33,100.0,3,2,0.63795507,High,Monitor
@@ -6580,7 +6580,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 64,103.5,4,0,0.16602802,Low,Loyalty rewards & referrals
 23,23.85,0,3,0.0067133605,Low,Monitor
 68,25.8,0,1,0.0025848718,Low,Monitor
-1,70.85,0,3,0.8099999,High,Discount or plan optimization
+1,70.85,0,3,0.8099999,High,Discount or pricing optimization
 2,69.8,0,3,0.4885358,Medium,Monitor
 26,59.45,2,2,0.031446263,Low,Monitor
 55,54.55,4,0,0.081999436,Low,Loyalty rewards & referrals
@@ -6597,12 +6597,12 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 2,44.5,0,3,0.3791002,Low,Monitor
 66,110.9,5,0,0.27886406,Low,Loyalty rewards & referrals
 38,105.0,4,0,0.31565687,Low,Loyalty rewards & referrals
-1,25.3,0,3,0.67550653,High,Discount or plan optimization
+1,25.3,0,3,0.67550653,High,Discount or pricing optimization
 22,55.15,2,2,0.23643748,Low,Monitor
 1,20.1,0,3,0.5257471,Medium,Monitor
 5,80.1,1,2,0.4962189,Medium,Feature engagement nudges
 29,69.05,3,2,0.027872957,Low,Monitor
-1,69.9,0,3,0.8079807,High,Discount or plan optimization
+1,69.9,0,3,0.8079807,High,Discount or pricing optimization
 3,20.4,0,3,0.08605328,Low,Monitor
 71,19.7,0,1,0.003396049,Low,Monitor
 9,50.1,1,3,0.33041975,Low,Monitor
@@ -6613,7 +6613,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,80.8,1,2,0.8137108,High,Monitor
 46,19.4,0,1,0.009788362,Low,Monitor
 2,62.05,1,3,0.2813202,Low,Monitor
-1,76.45,0,3,0.9107283,High,Discount or plan optimization
+1,76.45,0,3,0.9107283,High,Discount or pricing optimization
 64,60.05,5,0,0.014997262,Low,Loyalty rewards & referrals
 12,91.3,2,2,0.88190275,High,Monitor
 6,95.75,3,2,0.7305538,High,Monitor
@@ -6623,7 +6623,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 16,78.75,1,2,0.51413506,Medium,Feature engagement nudges
 25,55.55,1,3,0.10306221,Low,Monitor
 34,62.65,3,2,0.22805485,Low,Monitor
-1,74.5,0,3,0.7923132,High,Discount or plan optimization
+1,74.5,0,3,0.7923132,High,Discount or pricing optimization
 10,102.1,4,2,0.8647741,High,Monitor
 24,20.1,0,3,0.008150981,Low,Monitor
 10,70.3,3,2,0.15772007,Low,Monitor
@@ -6650,7 +6650,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 49,20.45,0,1,0.009439691,Low,Monitor
 27,81.45,1,2,0.31580174,Low,Monitor
 72,92.3,6,0,0.0035094814,Low,Loyalty rewards & referrals
-1,69.15,0,3,0.8889847,High,Discount or plan optimization
+1,69.15,0,3,0.8889847,High,Discount or pricing optimization
 72,53.65,4,0,0.008642156,Low,Loyalty rewards & referrals
 47,39.65,3,1,0.036565352,Low,Monitor
 1,54.65,1,3,0.526582,Medium,Monitor
@@ -6715,7 +6715,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 46,20.05,0,1,0.0046647885,Low,Monitor
 64,70.2,4,0,0.121947296,Low,Loyalty rewards & referrals
 37,19.5,0,1,0.07152369,Low,Monitor
-2,70.75,0,3,0.6071996,High,Discount or plan optimization
+2,70.75,0,3,0.6071996,High,Discount or pricing optimization
 13,45.3,2,3,0.4008888,Medium,Monitor
 72,115.15,6,0,0.0055996003,Low,Loyalty rewards & referrals
 68,72.95,4,0,0.015757175,Low,Loyalty rewards & referrals
@@ -6752,7 +6752,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 1,19.9,0,3,0.4805946,Medium,Monitor
 35,55.0,1,1,0.08366808,Low,Monitor
 71,72.9,4,0,0.03418312,Low,Loyalty rewards & referrals
-1,69.2,0,3,0.9061456,High,Discount or plan optimization
+1,69.2,0,3,0.9061456,High,Discount or pricing optimization
 69,25.6,0,1,0.0020682751,Low,Monitor
 14,19.75,0,3,0.027313806,Low,Monitor
 57,55.7,2,1,0.1439429,Low,Monitor
@@ -6797,14 +6797,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 40,19.1,0,1,0.0042507444,Low,Monitor
 6,20.4,0,3,0.0064476477,Low,Monitor
 39,100.45,4,0,0.061761215,Low,Loyalty rewards & referrals
-4,74.95,0,3,0.66890734,High,Discount or plan optimization
+4,74.95,0,3,0.66890734,High,Discount or pricing optimization
 15,29.7,1,3,0.41826844,Medium,Monitor
 1,50.35,3,2,0.5837903,Medium,Feature engagement nudges
 45,85.7,3,0,0.30673596,Low,Loyalty rewards & referrals
 64,47.85,4,0,0.16714832,Low,Loyalty rewards & referrals
 57,94.0,3,0,0.31286186,Low,Loyalty rewards & referrals
 72,69.85,4,0,0.0039931904,Low,Loyalty rewards & referrals
-1,70.3,0,3,0.80735123,High,Discount or plan optimization
+1,70.3,0,3,0.80735123,High,Discount or pricing optimization
 72,25.85,0,1,0.0023887814,Low,Monitor
 3,71.1,4,2,0.0155416485,Low,Monitor
 55,98.8,3,0,0.5905891,Medium,Monitor
@@ -6833,7 +6833,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 13,19.95,0,3,0.017723188,Low,Monitor
 9,91.75,3,2,0.8031565,High,Monitor
 29,89.65,3,2,0.24262972,Low,Monitor
-1,45.85,0,3,0.7579294,High,Discount or plan optimization
+1,45.85,0,3,0.7579294,High,Discount or pricing optimization
 1,79.55,1,2,0.8960819,High,Monitor
 18,55.95,1,3,0.1427533,Low,Monitor
 2,69.0,3,2,0.3924802,Low,Monitor
@@ -6852,7 +6852,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 14,91.65,2,2,0.6330756,High,Monitor
 4,88.85,2,2,0.7937741,High,Monitor
 48,60.6,2,1,0.04434823,Low,Monitor
-3,25.3,0,3,0.80925417,High,Discount or plan optimization
+3,25.3,0,3,0.80925417,High,Discount or pricing optimization
 8,65.5,3,2,0.010273813,Low,Monitor
 1,95.45,2,2,0.8659527,High,Monitor
 67,19.95,0,1,0.0036440508,Low,Monitor
@@ -6865,14 +6865,14 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 31,49.2,1,3,0.05503584,Low,Monitor
 64,19.45,0,1,0.010410327,Low,Monitor
 62,104.3,5,0,0.15846713,Low,Loyalty rewards & referrals
-1,69.7,0,3,0.87807566,High,Discount or plan optimization
+1,69.7,0,3,0.87807566,High,Discount or pricing optimization
 6,89.5,2,2,0.76026756,High,Monitor
 21,86.05,2,2,0.3229163,Low,Monitor
 72,25.2,0,1,0.0017757193,Low,Monitor
 32,35.15,2,1,0.4093918,Medium,Monitor
 71,99.65,4,0,0.02912274,Low,Loyalty rewards & referrals
 34,105.35,5,0,0.22145651,Low,Loyalty rewards & referrals
-3,35.15,1,3,0.6510246,High,Discount or plan optimization
+3,35.15,1,3,0.6510246,High,Discount or pricing optimization
 12,73.75,0,3,0.41736975,Medium,Monitor
 8,101.35,3,2,0.8511298,High,Monitor
 35,24.3,0,1,0.011722775,Low,Monitor
@@ -6912,16 +6912,16 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 54,79.85,1,2,0.18875518,Low,Monitor
 3,74.45,1,2,0.5295966,Medium,Feature engagement nudges
 53,74.1,4,0,0.027524035,Low,Loyalty rewards & referrals
-1,69.35,0,3,0.8890007,High,Discount or plan optimization
+1,69.35,0,3,0.8890007,High,Discount or pricing optimization
 15,18.8,0,3,0.010102888,Low,Monitor
 56,73.85,1,1,0.12872627,Low,Monitor
 5,64.4,3,2,0.17368783,Low,Monitor
 48,55.8,2,1,0.07486817,Low,Monitor
 25,20.05,0,3,0.05797306,Low,Monitor
-3,75.15,0,3,0.6593244,High,Discount or plan optimization
+3,75.15,0,3,0.6593244,High,Discount or pricing optimization
 58,99.15,4,0,0.16755365,Low,Loyalty rewards & referrals
 10,56.75,1,3,0.13418724,Low,Monitor
-1,69.6,0,3,0.8877294,High,Discount or plan optimization
+1,69.6,0,3,0.8877294,High,Discount or pricing optimization
 71,104.15,4,0,0.24180984,Low,Loyalty rewards & referrals
 65,110.8,5,0,0.018152095,Low,Loyalty rewards & referrals
 5,80.15,1,2,0.66815114,High,Monitor
@@ -6958,7 +6958,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 25,89.5,2,2,0.47445878,Medium,Feature engagement nudges
 22,74.4,0,2,0.36849162,Low,Monitor
 1,20.5,0,3,0.24744788,Low,Monitor
-4,74.35,0,3,0.68375534,High,Discount or plan optimization
+4,74.35,0,3,0.68375534,High,Discount or pricing optimization
 18,99.75,3,2,0.76140016,High,Monitor
 56,111.95,5,0,0.2994159,Low,Loyalty rewards & referrals
 53,94.0,4,0,0.29297116,Low,Loyalty rewards & referrals
@@ -6996,9 +6996,9 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 23,19.3,0,3,0.0048122252,Low,Monitor
 40,104.5,4,0,0.44530985,Medium,Monitor
 72,63.1,6,0,0.011350237,Low,Loyalty rewards & referrals
-3,75.05,0,3,0.7742335,High,Discount or plan optimization
+3,75.05,0,3,0.7742335,High,Discount or pricing optimization
 23,81.0,1,2,0.26413566,Low,Monitor
-1,74.45,0,3,0.80245817,High,Discount or plan optimization
+1,74.45,0,3,0.80245817,High,Discount or pricing optimization
 4,60.4,3,2,0.33660156,Low,Monitor
 62,84.95,5,0,0.019061225,Low,Loyalty rewards & referrals
 40,93.4,3,0,0.25904205,Low,Loyalty rewards & referrals
@@ -7006,7 +7006,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 34,85.2,2,2,0.47558382,Medium,Feature engagement nudges
 1,49.95,1,3,0.3079916,Low,Monitor
 51,20.65,0,1,0.0074206,Low,Monitor
-1,70.65,0,3,0.7757231,High,Discount or plan optimization
+1,70.65,0,3,0.7757231,High,Discount or pricing optimization
 39,20.15,0,1,0.005887981,Low,Monitor
 12,19.2,0,3,0.022332916,Low,Monitor
 12,59.8,2,2,0.1622585,Low,Monitor
@@ -7020,7 +7020,7 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 6,44.4,2,3,0.4556958,Medium,Monitor
 2,20.05,0,3,0.08122863,Low,Monitor
 55,60.0,2,1,0.17592376,Low,Monitor
-1,75.75,0,3,0.8676988,High,Discount or plan optimization
+1,75.75,0,3,0.8676988,High,Discount or pricing optimization
 38,69.5,0,1,0.32107112,Low,Monitor
 67,102.95,4,0,0.4330663,Medium,Monitor
 19,78.7,1,2,0.26549938,Low,Monitor
@@ -7029,5 +7029,5 @@ tenure,monthly_charges,num_features_used,segment,churn_risk,risk_level,recommend
 24,84.8,5,0,0.07333466,Low,Loyalty rewards & referrals
 72,103.2,4,0,0.02658474,Low,Loyalty rewards & referrals
 11,29.6,1,3,0.26588705,Low,Monitor
-4,74.4,0,3,0.7346821,High,Discount or plan optimization
+4,74.4,0,3,0.7346821,High,Discount or pricing optimization
 66,105.65,5,0,0.098836936,Low,Loyalty rewards & referrals

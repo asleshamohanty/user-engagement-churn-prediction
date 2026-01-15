@@ -96,22 +96,3 @@ st.write({
     "Recommended Action": user["recommended_action"]
 })
 
-st.sidebar.header("Filters")
-
-risk_filter = st.sidebar.multiselect(
-    "Risk Level",
-    df["risk_level"].unique(),
-    default=df["risk_level"].unique()
-)
-
-segment_filter = st.sidebar.multiselect(
-    "Segment",
-    df["segment"].unique(),
-    default=df["segment"].unique()
-)
-
-filtered_df = df[
-    (df["risk_level"].isin(risk_filter)) &
-    (df["segment"].isin(segment_filter))
-]
-

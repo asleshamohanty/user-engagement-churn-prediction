@@ -69,26 +69,14 @@ This modular architecture mirrors production analytics systems and allows each c
 ---
 
 ## Repository Structure
-│
-├── data/
-│ ├── raw/ # Original dataset
-│ └── processed/ # Cleaned and engineered datasets
-│
-├── notebooks/
-│ ├── 01_product_analytics.ipynb
-│ ├── 02_feature_engineering.ipynb
-│ ├── 03_model_training.ipynb
-│ ├── 04_shap_explainability.ipynb
-│ └── 05_user_segmentation.ipynb
-│
-├── models/
-│ └── churn_model.pkl
-│
-├── app/
-│ └── dashboard.py
-│
-├── requirements.txt
-└── README.md
+- data/
+  - raw/ – original dataset  
+  - processed/ – cleaned and engineered datasets  
+- notebooks/ – end-to-end analysis notebooks  
+- models/ – trained model artifacts  
+- app/ – dashboard application  
+- requirements.txt – dependencies  
+- README.md – documentation 
 
 
 ---
